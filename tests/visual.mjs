@@ -335,8 +335,10 @@ try {
     assert.equal(await page.locator(".cf-papers .cf-item").count(), expected.length);
     await page.locator('.cf-papers .cf-item', { hasText: paper("lth").shortTitle }).click();
     await page.waitForURL(/l=lth~sparse-subnetworks~formalizes/);
-    const card = await page.locator("#evidence-pane").innerText();
     const link = expected.find((l) => l.paper === "lth");
+    // The pane re-renders after the address changes; wait for it (slower CI runners).
+    await page.waitForFunction((q) => document.getElementById("evidence-pane")?.innerText.includes(q), link.quote.slice(0, 50), { timeout: 10000 }).catch(() => {});
+    const card = await page.locator("#evidence-pane").innerText();
     assert(card.includes(link.quote.slice(0, 50)), "verbatim quote shown");
     assert.match(card, /Quote matched to source text during catalogue assembly/);
     assert.match(await page.locator(".cf-note").innerText(), /not an asserted relationship/);

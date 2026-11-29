@@ -218,7 +218,7 @@
     "tests/readings.test.mjs": "c8394bf8b0ca9fcdb5000146311f02a5092a1b1c5ec6cbae0036df43bf840b45",
     "tests/snapshot.test.mjs": "b0a8f777db56be3b526c2aea07b2f48fac6c7f8d9a60b1f31f34b803143ba374",
     "tests/vault-scope.test.mjs": "50e11ee45dc65ba8bbc2a0f24cca0820dcae38c83c5dd1829ccfe82493e0d0a0",
-    "tests/visual.mjs": "b389293dae08a1335817a94b3cb03834b5dffe2cfa3c088d46b0627f58a224d8",
+    "tests/visual.mjs": "1e03b22372234c65e912b5d939160f056f59a89d195c19fa28369017fe9e2c20",
     "tsconfig.json": "801c53df254939cb31e3690b320603886c6e407d82ddb554d4164208719bf1b3",
     "tsconfig.node.json": "ee7bfd2d7cd478bf9d60039aa03f9a3d9a2351a832174643965949817c7856f1",
     "vite.config.ts": "99079e9ac5daeee467df9cbc1dda42d40933a6364487d68e7385eca4a10c779b",
