@@ -72,6 +72,15 @@ const paperOf = (id) => catalogue.papers.find((p) => p.id === id);
 const paths = (page) => new URL(page.url()).pathname.slice(prefix.length - 1) + new URL(page.url()).search;
 
 // ---------------------------------------------------------------------------
+/** Poll until `read()` deep-equals `expected` (up to 10 s); the caller still asserts. */
+async function settle(read, expected) {
+  const want = JSON.stringify(expected);
+  for (let t = 0; t < 100; t++) {
+    if (JSON.stringify(await read()) === want) return;
+    await new Promise((r) => setTimeout(r, 100));
+  }
+}
+
 await check("personal note routes render the approved slots, body and backlinks in order", async () => {
   const page = await newPage();
   try {
@@ -160,6 +169,7 @@ await check("concept readings have provenance, tabs, an outline and responsive c
   }
   await page.getByRole("tab", { name: /AI overview/i }).click();
   await page.waitForURL((u) => u.search === "?r=capacity-overview");
+  await page.locator(".reading-head .kind-chip", { hasText: "AI overview" }).waitFor({ timeout: 10000 }).catch(() => {});
   assert.equal(await page.locator(".reading-head .kind-chip").textContent(), "AI overview");
   await page.context().close();
 });
@@ -173,6 +183,7 @@ await check("Notes collections use approved targets and recover from zero matche
   const collections = page.getByRole("group", { name: "Reading collections" });
   for (const [name, expected] of [["Mathematics", conceptIds], ["Machine learning", paperIds], ["Concept readings", conceptIds], ["Paper readings", paperIds]]) {
     await collections.getByRole("button", { name: new RegExp("^" + name) }).click();
+    await settle(ids, expected);
     assert.deepEqual(await ids(), expected);
   }
   await page.getByRole("button", { name: "Compact", exact: true }).click();
@@ -181,6 +192,7 @@ await check("Notes collections use approved targets and recover from zero matche
   await page.getByRole("heading", { name: "No readings match these filters" }).waitFor();
   assert.equal(await page.locator(".notes-none").count(), 0);
   await page.getByRole("button", { name: "Clear search and filters" }).click();
+  await settle(ids, [...conceptIds, ...paperIds].sort());
   assert.deepEqual(await ids(), [...conceptIds, ...paperIds].sort());
   assert(await page.locator(".note-list.is-compact").isVisible());
   await page.getByRole("button", { name: "Comfortable", exact: true }).click();
