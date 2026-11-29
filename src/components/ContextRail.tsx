@@ -114,10 +114,6 @@ export default function ContextRail({ p }: { p: Paper }) {
             <CopyButton text={bibtex(p)} label="Copy BibTeX" />
           </p>
         </div>
-        <details className="rail-more">
-          <summary>How this record was verified</summary>
-          <p>{p.provenance ?? "Bibliographic record from the original V3 catalogue."}</p>
-        </details>
       </section>
 
       {s && (

@@ -4,6 +4,7 @@ import { restorePosition, savePosition } from "./lib/position";
 import { fromFor, recordFrom } from "./lib/journey";
 import { pageTitle, REPOSITORY_URL, SITE_NAME } from "./lib/identity";
 import Home from "./routes/Home";
+import { Logo } from "./components/Logo";
 import Papers from "./routes/Papers";
 import { Missing } from "./routes/Missing";
 import { search, type Hit } from "./lib/search";
@@ -16,6 +17,7 @@ const Paper = lazy(() => import("./routes/Paper"));
 const Hub = lazy(() => import("./routes/Hub"));
 const Notes = lazy(() => import("./routes/Notes"));
 const Note = lazy(() => import("./routes/Note"));
+const Videos = lazy(() => import("./routes/Videos"));
 const OwnerReview = reviewRoute && lazy(reviewRoute.load);
 
 const NAV: [string, string][] = [
@@ -23,6 +25,7 @@ const NAV: [string, string][] = [
   ["/graph", "Graph"],
   ["/papers", "Papers"],
   ["/notes", "Notes"],
+  ["/videos", "Videos"],
   ["/hub", "Hub"],
 ];
 if (reviewRoute) NAV.push([reviewRoute.path, reviewRoute.label]);
@@ -211,7 +214,7 @@ function Shell() {
       </a>
       <header className="masthead-bar">
         <Link className="brand" to="/" aria-label={`${SITE_NAME} home`}>
-          <span className="brand-mark" aria-hidden="true" />
+          <Logo size={30} />
           {SITE_NAME}
         </Link>
         <nav aria-label="Primary">
@@ -249,6 +252,7 @@ function Shell() {
             <Route path="/papers/:id" element={<Paper from={from} />} />
             <Route path="/notes/:slug" element={<Note />} />
             <Route path="/notes" element={<Notes />} />
+            <Route path="/videos" element={<Videos />} />
             <Route path="/hub" element={<Hub />} />
             {OwnerReview && <Route path={reviewRoute?.path} element={<OwnerReview />} />}
             <Route path="/atlas" element={<Navigate replace to={"/graph" + loc.search} />} />
@@ -259,7 +263,7 @@ function Shell() {
       </main>
       <footer>
         <p>
-          <strong>{SITE_NAME}</strong> — an independent research notebook. The catalogue was assembled with AI assistance. Summaries paraphrase each paper’s abstract or publication page.
+          <strong>{SITE_NAME}</strong> — an independent research notebook.
         </p>
         <a href={REPOSITORY_URL} rel="noopener noreferrer">
           Source on GitHub

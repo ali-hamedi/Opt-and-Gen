@@ -1,2 +1,152 @@
-origin: ""
-notes: {}
+origin: https://opt-and-gen-media.hamediseyedali.workers.dev
+notes:
+  ml-computing-numpy-broadcasting-65277a6a37f6b1d5:
+    video:
+      key: videos/numpy-broadcasting.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/numpy-broadcasting.mp4
+      type: video/mp4
+  ml-computing-tensors-845b8ebdbc857290:
+    video:
+      key: videos/tensors.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/tensors.mp4
+      type: video/mp4
+  ml-deep-learning-initialization-residual-paths-and-normalization-d01be75c4b9a82ed:
+    video:
+      key: videos/init-residual-normalization.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/init-residual-normalization.mp4
+      type: video/mp4
+  ml-foundations-empirical-risk-and-generalization-62448c63d5201b56:
+    video:
+      key: videos/empirical-risk-generalization.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/empirical-risk-generalization.mp4
+      type: video/mp4
+  ml-foundations-gradient-flow-and-spectral-learning-46e21eff7709e50a:
+    video:
+      key: videos/gradient-flow-spectral.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/gradient-flow-spectral.mp4
+      type: video/mp4
+  ml-learning-theory-ntk-tangent-features-fbdaa5c9d396d463:
+    video:
+      key: videos/neural-tangent-kernel.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/neural-tangent-kernel.mp4
+      type: video/mp4
+  ml-learning-theory-vc-dimension-9f24dcac5cf97d3d:
+    video:
+      key: videos/vc-dimension.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/vc-dimension.mp4
+      type: video/mp4
+  ml-optimization-backpropagation-and-reverse-mode-77a8b22e4a0be1c3:
+    video:
+      key: videos/backpropagation-reverse-mode.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/backpropagation-reverse-mode.mp4
+      type: video/mp4
+  ml-optimization-conditioning-and-preconditioning-f12d2521169cc443:
+    video:
+      key: videos/conditioning-and-preconditioning.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/conditioning-and-preconditioning.mp4
+      type: video/mp4
+  ml-optimization-implicit-acceleration-by-overparameterization-0e73ef7e4a10a49e:
+    video:
+      key: videos/implicit-acceleration.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/implicit-acceleration.mp4
+      type: video/mp4
+  ml-optimization-sgd-momentum-and-adam-591c8aba27e123b8:
+    video:
+      key: videos/sgd-momentum-adam.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/sgd-momentum-adam.mp4
+      type: video/mp4
+  ml-transformers-attention-8ab5a4bc5d836534:
+    video:
+      key: videos/attention.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/attention.mp4
+      type: video/mp4
+  ml-transformers-multi-head-attention-b6925b279050a298:
+    video:
+      key: videos/multihead.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/multihead.mp4
+      type: video/mp4
+  ml-transformers-rope-0e04a4f600ab331f:
+    video:
+      key: videos/rope.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/rope.mp4
+      type: video/mp4
+  math-calculus-convexity-and-constrained-optimization-9bf8dabff7496aba:
+    video:
+      key: videos/convexity-and-constrained-optimization.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/convexity-and-constrained-optimization.mp4
+      type: video/mp4
+  math-calculus-integrals-48a1ae521cc287d6:
+    video:
+      key: videos/integrals.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/integrals.mp4
+      type: video/mp4
+  math-calculus-integration-by-parts-fd2e80244636a995:
+    video:
+      key: videos/integration-by-parts.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/integration-by-parts.mp4
+      type: video/mp4
+  math-calculus-logarithm-fe3ff67a8cdc95b7:
+    video:
+      key: videos/logarithm.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/logarithm.mp4
+      type: video/mp4
+  math-calculus-taylor-expansion-and-error-260f96adb4ad8efb:
+    video:
+      key: videos/taylor-expansion-and-error.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/taylor-expansion-and-error.mp4
+      type: video/mp4
+  math-calculus-u-substitution-2f03b10ce0422ae1:
+    video:
+      key: videos/u-substitution.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/u-substitution.mp4
+      type: video/mp4
+  math-complex-analysis-euler-s-formula-b4641d0e3f1eba6c:
+    video:
+      key: videos/euler-formula.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/euler-formula.mp4
+      type: video/mp4
+  math-differential-equations-graph-heat-flow-8ae98deca7f55ac5:
+    video:
+      key: videos/graph-diffusion.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/graph-diffusion.mp4
+      type: video/mp4
+  math-differential-equations-linear-systems-and-euler-stability-0feb7255dff66057:
+    video:
+      key: videos/linear-systems-euler-stability.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/linear-systems-euler-stability.mp4
+      type: video/mp4
+  math-group-theory-permutations-and-dihedral-symmetry-eafe32489ec52d27:
+    video:
+      key: videos/permutations-dihedral.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/permutations-dihedral.mp4
+      type: video/mp4
+  math-group-theory-subgroups-cyclic-groups-and-orders-432d75dccf099936:
+    video:
+      key: videos/subgroups-cyclic-orders.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/subgroups-cyclic-orders.mp4
+      type: video/mp4
+  math-information-theory-entropy-cross-entropy-and-kl-b85661b6ad95b3e5:
+    video:
+      key: videos/entropy-cross-entropy-and-kl.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/entropy-cross-entropy-and-kl.mp4
+      type: video/mp4
+  math-linear-algebra-gram-matrix-1e5ac4b8b5848f29:
+    video:
+      key: videos/gram-matrix.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/gram-matrix.mp4
+      type: video/mp4
+  math-linear-algebra-graph-laplacian-7c7883219851aec6:
+    video:
+      key: videos/graph-laplacian.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/graph-laplacian.mp4
+      type: video/mp4
+  math-linear-algebra-pca-widest-shadow-d68b9ac4b60d9131:
+    video:
+      key: videos/pca.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/pca.mp4
+      type: video/mp4
+  math-linear-algebra-qr-svd-and-numerical-least-squares-bd46075cf73eaff8:
+    video:
+      key: videos/qr-svd-least-squares.mp4
+      url: https://opt-and-gen-media.hamediseyedali.workers.dev/videos/qr-svd-least-squares.mp4
+      type: video/mp4

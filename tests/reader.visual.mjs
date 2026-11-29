@@ -87,12 +87,15 @@ await check("personal note routes render the approved slots, body and backlinks 
     await go(page, "notes");
     await page.getByRole("link", {name:"Lattice walk", exact:true}).click();
     await mathDone(page);
-    assert.deepEqual(await page.locator("main h1, main figure, main video, main .reading-prose").evaluateAll(els => els.map(e => e.matches(".reading-prose") ? "body" : e.localName)), ["h1","figure","body"]);
-    assert(await page.locator("figure img").evaluate(img => img.complete && img.naturalWidth > 0));
+    // Layout: title, body, then the drawing canvas (the connections wheel is not a slot).
+    assert.deepEqual(await page.locator("main h1, main figure:not(.note-wheel), main video, main .reading-prose").evaluateAll(els => els.map(e => e.matches(".reading-prose") ? "body" : e.localName)), ["h1","body","figure"]);
+    // The drawing loads into the pan/zoom canvas as inline SVG.
+    await page.locator(".drawing-viewer .dv-stage svg").first().waitFor();
+    assert((await page.locator(".drawing-viewer .dv-stage svg").first().boundingBox()).width > 0);
     assert(await page.locator(".reading-prose .katex").count());
     await page.locator(".reading-prose").getByRole("link", {name:"Training trajectory"}).click();
     await page.getByRole("heading", {name:"Training trajectory",exact:true}).waitFor();
-    assert.equal(await page.locator("main figure, main video").count(), 0);
+    assert.equal(await page.locator("main figure:not(.note-wheel), main video").count(), 0);
     await go(page, "papers/gptq");
     await page.getByRole("heading", {name:"Personal Notes",exact:true}).waitFor();
     assert.equal(await page.getByRole("heading", {name:"No notes yet"}).count(), 0);

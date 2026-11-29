@@ -92,12 +92,12 @@ try {
   const conceptOf = (id) => catalogue.concepts.find((c) => c.id === id);
 
   // ---------- navigation and search ----------
-  await check("five primary destinations, in order, each with its own page", async () => {
+  await check("six primary destinations, in order, each with its own page", async () => {
     const page = await newPage();
     await go(page, "");
     const nav = await page.getByRole("navigation", { name: "Primary" }).getByRole("link").allInnerTexts();
-    assert.deepEqual(nav, ["Home", "Graph", "Papers", "Notes", "Hub"]);
-    for (const [label, path, heading] of [["Graph", "/graph", /Literature, citations/], ["Papers", "/papers", /Bibliography/], ["Notes", "/notes", /^Personal Notes$/], ["Hub", "/hub", /Research entry points/], ["Home", "/", /^Optimization & Generalization$/]]) {
+    assert.deepEqual(nav, ["Home", "Graph", "Papers", "Notes", "Videos", "Hub"]);
+    for (const [label, path, heading] of [["Graph", "/graph", /Literature, citations/], ["Papers", "/papers", /Bibliography/], ["Notes", "/notes", /^Personal Notes$/], ["Videos", "/videos", /^Videos$/], ["Hub", "/hub", /Research entry points/], ["Home", "/", /^Optimization & Generalization$/]]) {
       await page.getByRole("navigation", { name: "Primary" }).getByRole("link", { name: label, exact: true }).click();
       await page.waitForURL((u) => u.pathname === prefix.slice(0, -1) + path || u.pathname === prefix + path.slice(1));
       await page.locator("h1", { hasText: heading }).waitFor();
@@ -187,7 +187,7 @@ try {
     for (const r of approved.slice(0, 3)) {
       assert.equal(await featured.getByRole("link", { name: r.title, exact: true }).and(page.locator(`[href$="?r=${r.id}"]`)).count(), 1);
     }
-    assert.equal(await page.locator(".home-showcase .motif").count(), 1);
+    assert.equal(await page.locator(".home-showcase .loss-surface").count(), 1);
     assert.equal(await page.locator(".home-lenses a").count(), catalogue.lenses.length);
     for (const lens of catalogue.lenses) {
       assert.equal(await page.getByRole("link", { name: lens.title, exact: true }).getAttribute("href"), prefix + "papers?lens=" + lens.id);
@@ -205,7 +205,6 @@ try {
     if (leadNote) assert.equal(await path.locator(`a[href$="/notes/${leadNote.slug}"]`).count(),1);
     else if (reading) assert.equal(await path.locator(`a[href$="?r=${reading.id}"]`).count(), 1);
     else assert.match(await path.innerText(), /No published reading for this paper/);
-    assert.equal(await page.getByRole("link", { name: "Open this neighbourhood" }).getAttribute("href"), prefix + "graph?p=permutation-invariance");
     assert.equal(await page.getByRole("link", { name: "Browse papers", exact: true }).getAttribute("href"), prefix + "papers");
     for (const width of [1440, 390]) {
       await page.setViewportSize({ width, height: width === 390 ? 844 : 900 });
@@ -583,7 +582,9 @@ try {
   await check("the workspace refuses cross-origin use and nothing leaves loopback", async () => {
     assert.equal((await fetch(address + "/api/notes", { headers: { Origin: "https://example.invalid" } })).status, 403);
     assert.equal((await fetch(address + "/api/note/unknown")).status, 404);
-    const outside = requests.filter((u) => !u.startsWith(origin + "/") && !u.startsWith(address + "/") && !u.startsWith("data:"));
+    // The only other origin is the registered read-only media Worker (publication/media.yml).
+    const media = (await readFile("publication/media.yml", "utf8")).match(/^origin:\s*"?([^"\s]+)"?/m)?.[1];
+    const outside = requests.filter((u) => !u.startsWith(origin + "/") && !u.startsWith(address + "/") && !u.startsWith("data:") && !(media && u.startsWith(media + "/videos/")));
     assert.deepEqual(outside, []);
     assert.deepEqual(errors, []);
   });

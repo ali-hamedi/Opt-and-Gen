@@ -32,6 +32,7 @@ export default function Paper({ from }: { from: From | null }) {
           </p>
           <h1>{p.title}</h1>
           <p className="byline">{authorLine(p.authors, 12)}</p>
+          <span className="paper-year-big" data-year={p.year} aria-hidden="true" />
         </>
       }
       actions={

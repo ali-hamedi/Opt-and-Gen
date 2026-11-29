@@ -1,81 +1,11 @@
 import notes from "virtual:personal-notes";
 import { Link } from "react-router-dom";
 import { CONCEPTS, LENSES, LINKS, PAPERS, QUESTIONS, RELATIONS, linksByPaper, paperById } from "../data/catalogue";
-import { graphHref, relationLabel } from "../components/Relation";
-import { edgeKey } from "../lib/lineage";
+import { LossSurface } from "../components/Logo";
 import { SITE_EYEBROW, SITE_NAME, SITE_SUBTITLE } from "../lib/identity";
-import { CitationArcs } from "../components/Motifs";
 import { READINGS, readingHref } from "../lib/readings";
 import { readingLabel } from "../data/readings";
 
-const find = (s: string, t: string) => RELATIONS.find((r) => r.source === s && r.target === t);
-
-/** One place where a direct citation and a two-step chain reach the same paper. */
-function FigureOne() {
-  const direct = find("permutation-invariance", "lth");
-  const first = find("permutation-invariance", "lmc");
-  const second = find("lmc", "lth");
-  if (!direct || !first || !second) return null;
-  const [lth, lmc, pi] = ["lth", "lmc", "permutation-invariance"].map((id) => paperById.get(id)!);
-  const node = (x: number, y: number, label: string, year: number, anchor: "start" | "middle" | "end", above = false) => (
-    <g transform={`translate(${x},${y})`}>
-      <circle r="4.5" className="fig-node" />
-      <text y={above ? -30 : 26} textAnchor={anchor} className="fig-title">
-        {label}
-      </text>
-      <text y={above ? -14 : 42} textAnchor={anchor} className="fig-year">
-        {year}
-      </text>
-    </g>
-  );
-  const href = (r: NonNullable<typeof direct>) => graphHref({ p: r.source, r: edgeKey(r) });
-  return (
-    <figure className="figure-one">
-      <svg viewBox="0 0 560 230" role="img" aria-labelledby="fig1-title fig1-desc">
-        <title id="fig1-title">Two routes from Entezari et al. to the Lottery Ticket Hypothesis</title>
-        <desc id="fig1-desc">
-          Permutation Invariance (2022) cites Linear Mode Connectivity (2020), which cites the Lottery Ticket Hypothesis (2019). Permutation
-          Invariance also cites the Lottery Ticket Hypothesis directly.
-        </desc>
-        <defs>
-          <marker
-            id="fig-arrow"
-            viewBox="0 0 10 10"
-            refX="9.5"
-            refY="5"
-            markerWidth="9"
-            markerHeight="9"
-            orient="auto"
-            markerUnits="userSpaceOnUse"
-          >
-            <path d="M1 1.5 L9.5 5 L1 8.5" fill="none" stroke="currentColor" strokeWidth="1.2" />
-          </marker>
-        </defs>
-        <path d="M488,168 L297,79" className="fig-edge" markerEnd="url(#fig-arrow)" />
-        <path d="M269,79 L78,168" className="fig-edge" markerEnd="url(#fig-arrow)" />
-        <path d="M490,172 L80,172" className="fig-edge fig-direct" markerEnd="url(#fig-arrow)" />
-        <text x="404" y="112" className="fig-label">
-          {relationLabel(first)}
-        </text>
-        <text x="156" y="112" textAnchor="end" className="fig-label">
-          {relationLabel(second)}
-        </text>
-        <text x="283" y="164" textAnchor="middle" className="fig-label">
-          {relationLabel(direct)} · direct
-        </text>
-        {node(70, 172, lth.shortTitle, lth.year, "start")}
-        {node(283, 74, lmc.shortTitle, lmc.year, "middle", true)}
-        {node(498, 172, "Permutation Invariance", pi.year, "end")}
-      </svg>
-      <figcaption>
-        <span className="fig-number">Figure 1.</span> Entezari et al. cite the lottery ticket hypothesis directly (
-        <Link to={href(direct)}>{relationLabel(direct)}</Link>) and through Frankle et al.’s study of linear mode connectivity (
-        <Link to={href(first)}>{relationLabel(first)}</Link>, then <Link to={href(second)}>{relationLabel(second)}</Link>). Each step is a
-        citation with a located passage.
-      </figcaption>
-    </figure>
-  );
-}
 
 const approved = READINGS.filter((reading) => reading.publication.status === "approved");
 const counts = [
@@ -131,12 +61,12 @@ function PathPreview() {
 export default function Home() {
   return (
     <div className="home-showcase">
-      <section className="masthead" aria-labelledby="home-title">
+      <section className="masthead hero" aria-labelledby="home-title">
+        <LossSurface />
         <div className="masthead-grid">
           <div className="masthead-identity">
             <p className="kicker motif-line">
               {SITE_EYEBROW}
-              <CitationArcs paper="permutation-invariance" />
             </p>
             <h1 id="home-title">{SITE_NAME}</h1>
             <p className="tagline">{SITE_SUBTITLE}</p>
@@ -183,12 +113,35 @@ export default function Home() {
         </ul>
       </section>
 
-      <section className="home-graph" aria-labelledby="feature-title">
+
+      <section className="home-notebook" aria-labelledby="notebook-title">
         <header className="section-label">
-          <h2 id="feature-title">Two routes to the lottery ticket hypothesis</h2>
-          <Link to={graphHref({ p: "permutation-invariance" })}>Open this neighbourhood →</Link>
+          <h2 id="notebook-title">From the notebook</h2>
+          <Link to="/notes">All {notes.length} notes →</Link>
         </header>
-        <FigureOne />
+        <ul className="notebook-tiles">
+          <li className="tile is-notes">
+            <Link to="/notes">
+              <strong>{notes.length}</strong>
+              <span>Personal Notes</span>
+              <small>Mathematics, machine learning and the research questions</small>
+            </Link>
+          </li>
+          <li className="tile is-videos">
+            <Link to="/videos">
+              <strong>{notes.filter((n) => n.video).length}</strong>
+              <span>Animations</span>
+              <small>Short visual derivations, each beside its note</small>
+            </Link>
+          </li>
+          <li className="tile is-drawings">
+            <Link to="/notes">
+              <strong>{notes.reduce((a, n) => a + n.drawings.length, 0)}</strong>
+              <span>Drawings</span>
+              <small>Hand-drawn diagrams you can zoom and search</small>
+            </Link>
+          </li>
+        </ul>
       </section>
 
       <PathPreview />

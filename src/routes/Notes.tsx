@@ -5,6 +5,7 @@ import { MODE, READINGS, readingHref, readingName, type Reading } from "../lib/r
 import { readingLabel, INSPECTION_LABEL, KIND_LABEL, REVIEW_LABEL, type ReadingKind } from "../data/readings";
 import { shortAuthors } from "../lib/cite";
 import { fold } from "../lib/search";
+import NoteWheel from "../components/NoteWheel";
 
 const KINDS: ReadingKind[] = ["author", "curated", "overview"];
 const COLLECTIONS = [
@@ -109,7 +110,12 @@ export default function Notes() {
         <h1>Personal Notes</h1>
       </header>
       {notes.length > 0 && <>
+        <NoteWheel />
         <div className="toolbar">
+          <div className="chips" role="group" aria-label="Collection">
+            <button type="button" aria-pressed={!group} onClick={() => update("group", "")}>All <span className="count">{notes.length}</span></button>
+            {groups.map(c => <button key={c} type="button" className={"c-" + c} aria-pressed={group === c} onClick={() => update("group", group === c ? "" : c)}>{c} <span className="count">{notes.filter(n => n.collection === c).length}</span></button>)}
+          </div>
           <label className="field">
             Collection
             <select value={group} onChange={e => update("group", e.target.value)}>
@@ -117,19 +123,20 @@ export default function Notes() {
               {groups.map(c => <option key={c}>{c}</option>)}
             </select>
           </label>
-          {!pool.length && <label className="field">
+          {!pool.length && <label className="field field-wide">
             Search notes
-            <input type="search" value={q} onChange={e => update("q", e.target.value)} />
+            <input type="search" value={q} placeholder="e.g. entropy, attention" onChange={e => update("q", e.target.value)} />
           </label>}
         </div>
-        <p role="status">{filtered.length} of {notes.length} published notes</p>
+        <p role="status" className="result-count">{filtered.length} of {notes.length} published notes</p>
         {groups.map(c => {
           const items = filtered.filter(n => n.collection === c);
-          return items.length > 0 && <section key={c}>
+          return items.length > 0 && <section key={c} className={"pn-group c-" + c}>
             <h2>{c} · {items.length}</h2>
             <ul className="personal-note-list">
               {items.map(n => <li key={n.id}>
-                <Link to={"/notes/" + n.slug}>{n.title}</Link> · {n.words} words
+                <Link to={"/notes/" + n.slug}>{n.title}</Link>
+                <span className="pn-meta">{n.words} words{n.drawings.length ? <span className="pn-badge is-draw">{n.drawings.length} drawing{n.drawings.length > 1 ? "s" : ""}</span> : null}{n.video ? <span className="pn-badge is-video">{"▶\uFE0E video"}</span> : null}</span>
               </li>)}
             </ul>
           </section>;
@@ -221,7 +228,6 @@ export default function Notes() {
       ))}
 
       </>}
-      <details><summary>Editorial policy</summary><p>Personal Notes are entries from the author’s notebook released with the owner’s consent. Batch authorization applies to the source versions selected on November 29, 2026. The release records preparation and tool use where known. These notes have not been peer reviewed.</p></details>
       {MODE === "preview" && pending.length > 0 && (
         <section className="note-group is-pending" aria-labelledby="group-pending">
           <header className="section-label">
