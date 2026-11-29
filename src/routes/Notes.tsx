@@ -5,7 +5,7 @@ import { MODE, READINGS, readingHref, readingName, type Reading } from "../lib/r
 import { readingLabel, INSPECTION_LABEL, KIND_LABEL, REVIEW_LABEL, type ReadingKind } from "../data/readings";
 import { shortAuthors } from "../lib/cite";
 import { fold } from "../lib/search";
-import NoteWheel from "../components/NoteWheel";
+import NoteWheel, { collectionLabel } from "../components/NoteWheel";
 
 const KINDS: ReadingKind[] = ["author", "curated", "overview"];
 const COLLECTIONS = [
@@ -114,13 +114,13 @@ export default function Notes() {
         <div className="toolbar">
           <div className="chips" role="group" aria-label="Collection">
             <button type="button" aria-pressed={!group} onClick={() => update("group", "")}>All <span className="count">{notes.length}</span></button>
-            {groups.map(c => <button key={c} type="button" className={"c-" + c} aria-pressed={group === c} onClick={() => update("group", group === c ? "" : c)}>{c} <span className="count">{notes.filter(n => n.collection === c).length}</span></button>)}
+            {groups.map(c => <button key={c} type="button" className={"c-" + c} aria-pressed={group === c} onClick={() => update("group", group === c ? "" : c)}>{collectionLabel(c)} <span className="count">{notes.filter(n => n.collection === c).length}</span></button>)}
           </div>
           <label className="field">
             Collection
             <select value={group} onChange={e => update("group", e.target.value)}>
               <option value="">All collections</option>
-              {groups.map(c => <option key={c}>{c}</option>)}
+              {groups.map(c => <option key={c} value={c}>{collectionLabel(c)}</option>)}
             </select>
           </label>
           {!pool.length && <label className="field field-wide">
@@ -132,7 +132,7 @@ export default function Notes() {
         {groups.map(c => {
           const items = filtered.filter(n => n.collection === c);
           return items.length > 0 && <section key={c} className={"pn-group c-" + c}>
-            <h2>{c} · {items.length}</h2>
+            <h2>{collectionLabel(c)} <span className="count">{items.length}</span></h2>
             <ul className="personal-note-list">
               {items.map(n => <li key={n.id}>
                 <Link to={"/notes/" + n.slug}>{n.title}</Link>

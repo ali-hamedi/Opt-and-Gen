@@ -4,6 +4,8 @@ import notes, { type PersonalNote } from "virtual:personal-notes";
 
 const ORDER = ["Math", "ML", "Opt-research"];
 export const COLLECTION_COLOR: Record<string, string> = { Math: "var(--c-math)", ML: "var(--c-ml)", "Opt-research": "var(--c-opt)" };
+/** Display name of a collection; the folder name stays the key. */
+export const collectionLabel = (c: string) => (c === "Opt-research" ? "Paper notes" : c);
 
 /**
  * Every published note on one circle, grouped by collection; a curve through
@@ -58,7 +60,6 @@ export default function NoteWheel({ current, size = 860 }: { current?: string; s
   return (
     <figure className="note-wheel">
       <svg viewBox={`0 0 ${size} ${size}`} role="img" aria-label={`${notes.length} notes on a circle by collection; curves join linked notes.`}>
-        <circle cx={C} cy={C} r={R - 8} className="nw-disc" />
         {arcs.map(({ c, a, b }) => (
           <g key={c}>
             <path d={arcPath(a, b, R + 6)} className="nw-arc" style={{ stroke: COLLECTION_COLOR[c] }} />
@@ -70,13 +71,11 @@ export default function NoteWheel({ current, size = 860 }: { current?: string; s
           const [x1, y1] = at(a.t, R - 6),
             [x2, y2] = at(b.t, R - 6);
           const on = active && (l.a === active || l.b === active);
-          const color = COLLECTION_COLOR[(on ? pos.get(active!)! : a).n.collection];
           return (
             <path
               key={l.a + l.b}
               d={`M${x1},${y1} Q${C},${C} ${x2},${y2}`}
               className={"nw-link" + (on ? " is-on" : active ? " is-off" : "")}
-              style={{ stroke: color }}
             />
           );
         })}
@@ -99,8 +98,8 @@ export default function NoteWheel({ current, size = 860 }: { current?: string; s
               aria-label={n.title + " — connections wheel"}
               onKeyDown={(e) => e.key === "Enter" && go(n)}
             >
-              <circle r={n.slug === current ? 7 : 4.2} style={{ fill: COLLECTION_COLOR[n.collection] }} />
-              <text x={right ? 13 : -13} y={4} textAnchor={right ? "start" : "end"} transform={`rotate(${deg.toFixed(1)})`}>
+              <circle r={n.slug === current ? 5 : 2.6} style={{ fill: COLLECTION_COLOR[n.collection] }} />
+              <text x={right ? 10 : -10} y={4} textAnchor={right ? "start" : "end"} transform={`rotate(${deg.toFixed(1)})`}>
                 {title}
               </text>
             </g>
@@ -109,8 +108,8 @@ export default function NoteWheel({ current, size = 860 }: { current?: string; s
         {arcs.map(({ c, a, b }) => {
           const [x, y] = at((a + b) / 2, R * 0.55);
           return (
-            <text key={c} x={x} y={y} className="nw-label" textAnchor="middle" style={{ fill: COLLECTION_COLOR[c] }}>
-              {c}
+            <text key={c} x={x} y={y} className="nw-label" textAnchor="middle">
+              {collectionLabel(c)}
             </text>
           );
         })}

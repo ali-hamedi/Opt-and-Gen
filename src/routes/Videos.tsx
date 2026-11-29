@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import notes from "virtual:personal-notes";
 import { Player } from "./Note";
-import { COLLECTION_COLOR } from "../components/NoteWheel";
+import { COLLECTION_COLOR, collectionLabel } from "../components/NoteWheel";
 import { pageTitle } from "../lib/identity";
 import { fold } from "../lib/search";
 
@@ -61,8 +61,8 @@ export default function Videos() {
         <section className="video-stage" aria-label={"Now playing: " + current.title}>
           <Player key={current.slug} video={current.video!} title={current.title} />
           <div className="video-stage-meta">
-            <span className="coll-chip" style={{ background: COLLECTION_COLOR[current.collection] }}>
-              {current.collection}
+            <span className="coll-chip">
+              {collectionLabel(current.collection)}
             </span>
             <h2>{current.title}</h2>
             <Link className="button" to={"/notes/" + current.slug}>
@@ -81,7 +81,7 @@ export default function Videos() {
           </button>
           {GROUPS.map((c) => (
             <button key={c} type="button" aria-pressed={group === c} onClick={() => set("collection", group === c ? "" : c)}>
-              {c} <span className="count">{withVideo.filter((n) => n.collection === c).length}</span>
+              {collectionLabel(c)} <span className="count">{withVideo.filter((n) => n.collection === c).length}</span>
             </button>
           ))}
         </div>
@@ -107,7 +107,7 @@ export default function Videos() {
                 <span className="video-play">{"▶\uFE0E"}</span>
               </span>
               <span className="video-meta">
-                <small>{n.collection}</small>
+                <small>{collectionLabel(n.collection)}</small>
                 <strong>{n.title}</strong>
               </span>
             </button>

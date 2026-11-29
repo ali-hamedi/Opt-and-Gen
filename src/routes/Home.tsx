@@ -1,7 +1,7 @@
 import notes from "virtual:personal-notes";
 import { Link } from "react-router-dom";
 import { CONCEPTS, LENSES, LINKS, PAPERS, QUESTIONS, RELATIONS, linksByPaper, paperById } from "../data/catalogue";
-import { LossSurface } from "../components/Logo";
+import descent from "../assets/descent.webp";
 import { SITE_EYEBROW, SITE_NAME, SITE_SUBTITLE } from "../lib/identity";
 import { READINGS, readingHref } from "../lib/readings";
 import { readingLabel } from "../data/readings";
@@ -62,7 +62,6 @@ export default function Home() {
   return (
     <div className="home-showcase">
       <section className="masthead hero" aria-labelledby="home-title">
-        <LossSurface />
         <div className="masthead-grid">
           <div className="masthead-identity">
             <p className="kicker motif-line">
@@ -88,6 +87,7 @@ export default function Home() {
             </p>
           </div>
         </div>
+        <img className="hero-art" src={descent} alt="" width={1800} height={600} decoding="async" />
         <ul className="home-counts" aria-label="Collection">
           {counts.map(([count, label]) => (
             <li key={label}>

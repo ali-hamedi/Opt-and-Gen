@@ -22,7 +22,7 @@ const output = process.env.ATLAS_SCREENSHOTS ?? (await mkdtemp(path.join(os.tmpd
 await mkdir(output, { recursive: true });
 const prefix = SITE_BASE;
 const siteName = "Optimization & Generalization";
-const types = { ".js": "application/javascript", ".css": "text/css", ".html": "text/html", ".woff2": "font/woff2", ".woff": "font/woff", ".ttf": "font/ttf" };
+const types = { ".js": "application/javascript", ".css": "text/css", ".html": "text/html", ".woff2": "font/woff2", ".woff": "font/woff", ".ttf": "font/ttf", ".webp": "image/webp" };
 const server = http.createServer(async (req, res) => {
   const pathname = new URL(req.url, "http://localhost").pathname;
   if (!pathname.startsWith(prefix)) return res.writeHead(404).end();
@@ -187,7 +187,7 @@ try {
     for (const r of approved.slice(0, 3)) {
       assert.equal(await featured.getByRole("link", { name: r.title, exact: true }).and(page.locator(`[href$="?r=${r.id}"]`)).count(), 1);
     }
-    assert.equal(await page.locator(".home-showcase .loss-surface").count(), 1);
+    assert.equal(await page.locator(".home-showcase .hero-art").count(), 1);
     assert.equal(await page.locator(".home-lenses a").count(), catalogue.lenses.length);
     for (const lens of catalogue.lenses) {
       assert.equal(await page.getByRole("link", { name: lens.title, exact: true }).getAttribute("href"), prefix + "papers?lens=" + lens.id);

@@ -103,14 +103,19 @@ export function isText(bytes) {
 
 /**
  * Text files are the default. The only binaries a snapshot may contain are
- * approved attachments and PNG documentation images, each matching its magic
- * number. Anything else that is not UTF-8 text is rejected even if approved.
+ * approved attachments, PNG documentation images and WebP site images under
+ * src/assets/, each matching its magic number. Anything else that is not UTF-8 text is rejected even if approved.
  */
 function checkContent(file, bytes) {
   if (file.startsWith(ASSET_DIR))
     return validateAsset(file.slice(ASSET_DIR.length), bytes);
   if (/^docs\/images\/[a-z0-9-]+\.png$/.test(file)) {
     if (!MAGIC.png(bytes)) throw Error(file + " is not a PNG");
+    return;
+  }
+  if (/^src\/assets\/[a-z0-9-]+\.webp$/.test(file)) {
+    const riff = bytes.subarray(0, 4).toString("latin1") === "RIFF" && bytes.subarray(8, 12).toString("latin1") === "WEBP";
+    if (!riff) throw Error(file + " is not a WebP image");
     return;
   }
   if (!isText(bytes)) throw Error("Unexpected binary file: " + file);
@@ -178,7 +183,7 @@ export async function verifySnapshot(snapshot) {
 }
 
 const ARTIFACT_ASSET =
-  /^assets\/[A-Za-z0-9_-]+-[A-Za-z0-9_-]{8}\.(js|css|woff2|woff|ttf)$/;
+  /^assets\/[A-Za-z0-9_-]+-[A-Za-z0-9_-]{8}\.(js|css|woff2|woff|ttf|webp)$/;
 
 /**
  * Verify a generated Pages artifact: only the shell, hashed bundles and fonts,

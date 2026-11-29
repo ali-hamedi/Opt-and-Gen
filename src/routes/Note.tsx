@@ -4,7 +4,7 @@ import notes, { type PersonalNote } from "virtual:personal-notes";
 import { conceptById, paperById } from "../data/catalogue";
 import { NoteBody, useNote } from "../components/Reading";
 import DrawingViewer from "../components/DrawingViewer";
-import NoteWheel from "../components/NoteWheel";
+import NoteWheel, { collectionLabel } from "../components/NoteWheel";
 import { pageTitle } from "../lib/identity";
 import { Missing } from "./Missing";
 
@@ -108,7 +108,7 @@ export function PersonalReading({ n }: { n: PersonalNote }) {
               <li key={b.id} className={"c-" + b.collection}>
                 <Link to={"/notes/" + b.slug}>
                   <small>
-                    {b.collection} · {backlinks.includes(b) ? "links here" : "linked from this note"}
+                    {collectionLabel(b.collection)} · {backlinks.includes(b) ? "links here" : "linked from this note"}
                   </small>
                   <span>{b.title}</span>
                 </Link>
@@ -134,7 +134,7 @@ export default function Note() {
         <header className="note-hero">
           <p className="note-crumbs">
             <Link to="/notes">Personal Notes</Link>
-            <span className="coll-chip">{n.collection}</span>
+            <span className="coll-chip">{collectionLabel(n.collection)}</span>
           </p>
           <h1>{n.title}</h1>
           <ul className="note-stats">
@@ -158,7 +158,6 @@ export default function Note() {
       <section className="note-connections" aria-labelledby="connections-title">
         <header className="section-label">
           <h2 id="connections-title">Note connections</h2>
-          <Link to={"/graph?note=" + n.slug}>Explore note connections →</Link>
         </header>
         <NoteWheel current={n.slug} />
       </section>

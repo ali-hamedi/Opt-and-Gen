@@ -73,9 +73,6 @@ export default function Graph() {
   const edge = RELATIONS.find((r) => edgeKey(r) === get("r"));
   const link = LINKS.find((l) => linkKey(l) === get("l"));
   const selected = paperById.get(id);
-  const note = notes.find(n => n.slug === get("note"));
-  const neighbours = note ? notes.filter(n => n.id !== note.id &&
-    (note.links.includes("/notes/" + n.slug) || n.links.includes("/notes/" + note.slug))) : [];
 
   // Every selection is a URL, so it can be shared and Back restores it.
   const go = (next: Record<string, string | number | undefined>, replace = false) => {
@@ -136,7 +133,7 @@ export default function Graph() {
     .filter(hit => hit.kind !== "reading" || hit.href.startsWith("/notes/")).slice(0, 6) : [];
   const choose = (kind: string, target: string) => {
     setQuery("");
-    if (kind === "reading") navigate("/graph?note=" + target);
+    if (kind === "reading") navigate(hits.find((h) => h.id === target)?.href ?? "/notes");
     else if (kind === "concept") go({ mode: mode === "citations" ? "concepts" : mode, c: target, p: "", r: "", l: "" });
     else go({ mode: mode === "concepts" ? "combined" : mode, p: target, c: "", r: "", l: "" });
   };
@@ -153,16 +150,6 @@ export default function Graph() {
         </p>
       </header>
 
-      {note && <section aria-label="Note connections">
-        <h2><Link to={"/notes/" + note.slug}>{note.title}</Link></h2>
-        {note.target && <Link to={"/" + note.target.type + "s/" + note.target.id}>
-          {(note.target.type === "paper" ? paperById : conceptById).get(note.target.id)?.title}
-        </Link>}
-        {neighbours.length > 0 && <ul>{neighbours.map(n => <li key={n.id}>
-          <Link to={"/graph?note=" + n.slug}>{n.title}</Link>
-          {" · "}{note.links.includes("/notes/" + n.slug) ? "Linked note" : "Backlink"}
-        </li>)}</ul>}
-      </section>}
 
       <div className="graph-modes" role="tablist" aria-label="Graph layer">
         {MODES.map(([m, label, gloss]) => (
