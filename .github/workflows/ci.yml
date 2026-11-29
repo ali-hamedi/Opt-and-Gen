@@ -1,0 +1,43 @@
+name: CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run content:check -- --public-only
+      - run: node scripts/media-allowlist.mjs --check
+      # Working tree, index and the checked-out commit, each against its own manifest.
+      - run: node scripts/check-tree.mjs --worktree --index --commit HEAD
+      - run: npm test
+      - run: npx tsc -b && node scripts/site.mjs
+      - run: node scripts/check-tree.mjs --artifact dist
+      - run: node scripts/site.mjs --fixtures
+      - run: node scripts/reproduce.mjs
+  browser:
+    needs: verify
+    runs-on: ubuntu-latest
+    env:
+      # GitHub's Ubuntu runners ship Google Chrome; playwright-core drives it.
+      CHROMIUM_BIN: /usr/bin/google-chrome
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run content:check -- --public-only
+      - run: node scripts/media-allowlist.mjs --check
+      - run: npx tsc -b && node scripts/site.mjs
+      - run: node tests/visual.mjs
+      - run: node scripts/site.mjs --fixtures && node tests/reader.visual.mjs

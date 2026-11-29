@@ -1,0 +1,70 @@
+.owner-review > section {
+  margin-block: 2rem;
+}
+
+.owner-review .table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.owner-review table :is(th, td) {
+  padding: .5rem .75rem;
+  text-align: start;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--rule);
+}
+
+.review-list,
+.review-commands {
+  display: grid;
+  gap: .75rem;
+  list-style: none;
+  padding: 0;
+}
+
+.review-list h3 {
+  margin-top: 0;
+}
+
+.review-list details {
+  margin-top: .75rem;
+}
+
+.review-list summary {
+  cursor: pointer;
+}
+
+.review-fields {
+  display: grid;
+  grid-template-columns: minmax(8rem, max-content) minmax(0, 1fr);
+  gap: .25rem 1rem;
+  margin-block: 1rem;
+}
+
+.review-fields dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.review-fields ul {
+  margin: 0;
+  padding-inline-start: 1.25rem;
+}
+
+.review-commands pre {
+  margin: .25rem 0 0;
+  padding: .5rem .75rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  border: 1px solid var(--rule);
+}
+
+@media (max-width: 36rem) {
+  .review-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .review-fields dd + dt {
+    margin-top: .5rem;
+  }
+}

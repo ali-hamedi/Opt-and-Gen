@@ -1,0 +1,52 @@
+{
+  "name": "opt-and-gen",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Optimization & Generalization \u2014 an independent research notebook. Notes on mathematics, learning, and computation.",
+  "scripts": {
+    "dev": "node scripts/site.mjs --dev",
+    "check": "node scripts/check-tree.mjs",
+    "approve": "node scripts/approve.mjs",
+    "readings": "node scripts/readings.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build": "npm run check && tsc -b && node scripts/site.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "visual": "node tests/visual.mjs && node scripts/site.mjs --fixtures && node tests/reader.visual.mjs",
+    "reproduce": "node scripts/reproduce.mjs",
+    "release": "node scripts/clean-release.mjs",
+    "verify": "npm test && npm run build && node scripts/check-tree.mjs --artifact dist && npm run visual && npm run reproduce",
+    "local": "node local/server.mjs",
+    "preview:private": "node scripts/site.mjs --dev --preview",
+    "content:inventory": "node scripts/content.mjs inventory",
+    "content:approve": "node scripts/content.mjs approve",
+    "content:sync": "node scripts/content.mjs sync",
+    "content:check": "node scripts/content.mjs check",
+    "media:allowlist": "node scripts/media-allowlist.mjs",
+    "media:inventory": "node scripts/media-inventory.mjs",
+    "media:deploy": "node scripts/media-allowlist.mjs --check && npx --yes wrangler@4 deploy --config workers/media/wrangler.toml"
+  },
+  "dependencies": {
+    "dompurify": "^3.5.0",
+    "katex": "^0.18.4",
+    "marked": "^18.0.11",
+    "marked-footnote": "^1.4.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-router-dom": "^7.18.3",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/source-serif-4": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "playwright-core": "^1.65.1",
+    "prettier": "^3.10.1",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.16"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

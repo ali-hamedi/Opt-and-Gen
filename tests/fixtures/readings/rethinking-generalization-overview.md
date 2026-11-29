@@ -1,0 +1,3 @@
+*Synthetic fixture text for automated tests; it is not a reading of this paper.* The paragraph has the length and register of a real overview so that the reader's layout for short generated text can be checked. It names a question, a contribution, a setting and a qualification in turn, each as a placeholder sentence about generalization experiments. A real overview would paraphrase the paper's abstract and cite it; this one cites nothing and claims nothing. The second paragraph exists to show paragraph spacing.
+
+Placeholder sentences continue here, at a comfortable length, so that the box, the notice and the provenance disclosure can be judged together on desktop, tablet and phone.

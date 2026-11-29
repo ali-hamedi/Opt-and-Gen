@@ -1,0 +1,1505 @@
+{
+  "notes": [
+    {
+      "id": "ml-datasets-models-and-phenomena-ca2b72a2559a9891",
+      "slug": "ml-datasets-models-and-phenomena-ca2b72a2559a9891",
+      "path": "ML/Datasets, Models and Phenomena.md",
+      "title": "Datasets, Models and Phenomena",
+      "collection": "ML",
+      "digest": "94aca88f71ad23856fe2e9f18711a3bb995bc4e74cc1746a1315e02ed9710a7f",
+      "snapshot": "94aca88f71ad23856fe2e9f18711a3bb995bc4e74cc1746a1315e02ed9710a7f",
+      "words": 43,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-double-descent-208e0cfa065775cb",
+      "slug": "ml-double-descent-208e0cfa065775cb",
+      "path": "ML/Double Descent.md",
+      "title": "Double Descent",
+      "collection": "ML",
+      "target": {
+        "type": "concept",
+        "id": "interpolation"
+      },
+      "digest": "0714dc4bc80c92d281b57bd059813dac18bf59cbef90d1febaecaf26fcd75c4e",
+      "snapshot": "0714dc4bc80c92d281b57bd059813dac18bf59cbef90d1febaecaf26fcd75c4e",
+      "words": 479,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-input-encoding-via-random-compression-6bae2e644be6776e",
+      "slug": "ml-input-encoding-via-random-compression-6bae2e644be6776e",
+      "path": "ML/Input encoding via random compression.md",
+      "title": "Input encoding via random compression",
+      "collection": "ML",
+      "digest": "93f0ebfe4b6d2e2a90388abcbab8b28fdb3f9f6e197e43b3d1bfe74c0a4cb4dd",
+      "snapshot": "93f0ebfe4b6d2e2a90388abcbab8b28fdb3f9f6e197e43b3d1bfe74c0a4cb4dd",
+      "words": 1707,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-manifold-capacity-5bea0154ab2f2ab4",
+      "slug": "ml-manifold-capacity-5bea0154ab2f2ab4",
+      "path": "ML/Manifold Capacity.md",
+      "title": "Manifold Capacity",
+      "collection": "ML",
+      "digest": "c0aeb65d6a98a15f0509ff1dceb766141ae1194e1ca5fbebf3745e54ad5f12f1",
+      "snapshot": "c0aeb65d6a98a15f0509ff1dceb766141ae1194e1ca5fbebf3745e54ad5f12f1",
+      "words": 53,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-random-features-ce69518a970198da",
+      "slug": "ml-random-features-ce69518a970198da",
+      "path": "ML/Random Features.md",
+      "title": "Random Features",
+      "collection": "ML",
+      "digest": "43dd64f429b19664cdb5ea0ae938199e8488b746ea43507ab83691b7e63dc950",
+      "snapshot": "43dd64f429b19664cdb5ea0ae938199e8488b746ea43507ab83691b7e63dc950",
+      "words": 300,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-regularization-e1afd8178f253771",
+      "slug": "ml-regularization-e1afd8178f253771",
+      "path": "ML/Regularization.md",
+      "title": "Regularization",
+      "collection": "ML",
+      "digest": "f332ca30ca3ca1bff1814bc5c6783a85d6ce57b14dab87f8cc6bf70d761872f8",
+      "snapshot": "f332ca30ca3ca1bff1814bc5c6783a85d6ce57b14dab87f8cc6bf70d761872f8",
+      "words": 104,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-terminology-06c1fca143b52127",
+      "slug": "ml-terminology-06c1fca143b52127",
+      "path": "ML/TERMINOLOGY.md",
+      "title": "TERMINOLOGY",
+      "collection": "ML",
+      "digest": "bab2643ce0c05c8b7166cca23c2b0da8738ef9b53aa590c25ada274c04a8abdc",
+      "snapshot": "bab2643ce0c05c8b7166cca23c2b0da8738ef9b53aa590c25ada274c04a8abdc",
+      "words": 908,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-weight-decay-01e9f9516b286d94",
+      "slug": "ml-weight-decay-01e9f9516b286d94",
+      "path": "ML/Weight Decay.md",
+      "title": "Weight Decay",
+      "collection": "ML",
+      "digest": "c07543287acae6cf0b18837427faa63d4cb5babdea2816cec2daf5a28521d504",
+      "snapshot": "c07543287acae6cf0b18837427faa63d4cb5babdea2816cec2daf5a28521d504",
+      "words": 538,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-computing-asymptotic-complexity-423717e0f3345f45",
+      "slug": "ml-computing-asymptotic-complexity-423717e0f3345f45",
+      "path": "ML/computing/Asymptotic Complexity.md",
+      "title": "Asymptotic Complexity",
+      "collection": "ML",
+      "digest": "f090645b422a32eec48b7c70c402651653eecea9890138ba063696d0c9d18723",
+      "snapshot": "f090645b422a32eec48b7c70c402651653eecea9890138ba063696d0c9d18723",
+      "words": 31,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-computing-numpy-broadcasting-65277a6a37f6b1d5",
+      "slug": "ml-computing-numpy-broadcasting-65277a6a37f6b1d5",
+      "path": "ML/computing/NumPy broadcasting.md",
+      "title": "Broadcasting & matmul: is it O(1)?",
+      "collection": "ML",
+      "digest": "f30dc369a227e77cf8844c14013a69b257e355a112f50b0ab217e115f91adc8d",
+      "snapshot": "949d8f2d0b8aadca75a3b56ae9cb82240ad73b06a155bc4e761999f9de314e71",
+      "words": 231,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "numpy-broadcasting.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/ml-computing-numpy-broadcasting-65277a6a37f6b1d5-1.svg",
+          "digest": "9215c4cfbdf63fec2ba420ce67b42d00759b5f137ed2b67a98052c2e5d9ff224",
+          "alt": "Illustration 1 for Broadcasting & matmul: is it O(1)?"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-computing-tensors-845b8ebdbc857290",
+      "slug": "ml-computing-tensors-845b8ebdbc857290",
+      "path": "ML/computing/Tensors.md",
+      "title": "Tensors: axis bookkeeping",
+      "collection": "ML",
+      "digest": "e44a287fef5207a40035526895ae464d77fd9f4fb6a9a2723b13c92f603d8b10",
+      "snapshot": "be71ac10f45584fc26245871a39376740d68b87559adbecff2d0b998f9abcc20",
+      "words": 163,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "tensors.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/ml-computing-tensors-845b8ebdbc857290-1.svg",
+          "digest": "782fd6fe7c62d67483ede7a4f482c4a75cf3be5be4fc14baf7fae1932cb3afa8",
+          "alt": "Illustration 1 for Tensors: axis bookkeeping"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-deep-learning-initialization-residual-paths-and-normalization-d01be75c4b9a82ed",
+      "slug": "ml-deep-learning-initialization-residual-paths-and-normalization-d01be75c4b9a82ed",
+      "path": "ML/deep learning/Initialization residual paths and normalization.md",
+      "title": "Initialization, residual paths and normalization: keep the product from exploding",
+      "collection": "ML",
+      "digest": "819315b80241e96fa22759817f88290e80d3e5e9293bb4863cc14d158c9b2b12",
+      "snapshot": "bea7395b44b9a69ca7821e8fee37295d6a605958a5b2beb1351cc477a28edd99",
+      "words": 2286,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "init-residual-normalization.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/ml-deep-learning-initialization-residual-paths-and-normalization-d01be75c4b9a82ed-1.svg",
+          "digest": "3b2508d053ecb04094be9c3a790fc44d9b5db573d7f7449fb6d506dd98618c37",
+          "alt": "Illustration 1 for Initialization, residual paths and normalization: keep the product from exploding"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-foundations-empirical-risk-and-generalization-62448c63d5201b56",
+      "slug": "ml-foundations-empirical-risk-and-generalization-62448c63d5201b56",
+      "path": "ML/foundations/Empirical risk and generalization.md",
+      "title": "Empirical risk and generalization: the best-looking predictor lies",
+      "collection": "ML",
+      "digest": "c0ef8bb1902c1ed205078af94664e25b880a3697e7609084bf8d92d8fa6388d5",
+      "snapshot": "20764ad0341b9ea5f4ed67a3ca240a2686d553d85af5556f84b480094e34b7dd",
+      "words": 1757,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "empirical-risk-generalization.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/ml-foundations-empirical-risk-and-generalization-62448c63d5201b56-1.svg",
+          "digest": "2b73e97a7ea1765c6c95530f80a962b3d42dc50263ecbde462147933b2d84f38",
+          "alt": "Illustration 1 for Empirical risk and generalization: the best-looking predictor lies"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-foundations-gradient-flow-and-spectral-learning-46e21eff7709e50a",
+      "slug": "ml-foundations-gradient-flow-and-spectral-learning-46e21eff7709e50a",
+      "path": "ML/foundations/Gradient flow and spectral learning.md",
+      "title": "Gradient flow and spectral learning: training is a bank of clocks",
+      "collection": "ML",
+      "digest": "4b3c43c0be9907fc9ed78b9623e747adb0e63a86f8eb4b2f5e959146006ec64f",
+      "snapshot": "7c1b5f640ca40fae7db86d36da3cd9370ba89be0d2cda32cc16136a1c7a4f434",
+      "words": 1990,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "gradient-flow-spectral.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/ml-foundations-gradient-flow-and-spectral-learning-46e21eff7709e50a-1.svg",
+          "digest": "b68dc2991eb017bee31b4179e01898019fc509a9c5eb3ecc8a07b7b74ee4ffed",
+          "alt": "Illustration 1 for Gradient flow and spectral learning: training is a bank of clocks"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-learning-theory-model-complexity-measures-d4e33276a91b6f97",
+      "slug": "ml-learning-theory-model-complexity-measures-d4e33276a91b6f97",
+      "path": "ML/learning theory/Model Complexity Measures.md",
+      "title": "Model Complexity Measures",
+      "collection": "ML",
+      "digest": "6a3a03d74ef89f50c614870aea2e118c5563acdab03f6fce969751f9723775ba",
+      "snapshot": "6a3a03d74ef89f50c614870aea2e118c5563acdab03f6fce969751f9723775ba",
+      "words": 75,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-learning-theory-ntk-example-f847052341307b0b",
+      "slug": "ml-learning-theory-ntk-example-f847052341307b0b",
+      "path": "ML/learning theory/NTK - example.md",
+      "title": "NTK: worked example",
+      "collection": "ML",
+      "digest": "3ecdc3a688198cd9836abe11bd9b01e5675391eeacc00bc28cc079c08aad476e",
+      "snapshot": "3ecdc3a688198cd9836abe11bd9b01e5675391eeacc00bc28cc079c08aad476e",
+      "words": 695,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-learning-theory-ntk-tangent-features-fbdaa5c9d396d463",
+      "slug": "ml-learning-theory-ntk-tangent-features-fbdaa5c9d396d463",
+      "path": "ML/learning theory/NTK - tangent features.md",
+      "title": "Neural tangent kernel: fixed tangent features",
+      "collection": "ML",
+      "digest": "7e086b9065b05b768685dc892fc4a9372fb9a1409d2d9feaca331dcd6ccc5c0f",
+      "snapshot": "9b4841ea13bbe9cd112f303f31fb92d0b9fd707d66f7d24e56496cb96758b68a",
+      "words": 237,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "neural-tangent-kernel.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/ml-learning-theory-ntk-tangent-features-fbdaa5c9d396d463-1.svg",
+          "digest": "8aa892a38c1c5afbfd54db1726ffb09582ecd57cb3a706d73442b52d86b9788e",
+          "alt": "Illustration 1 for Neural tangent kernel: fixed tangent features"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-learning-theory-vc-dimension-9f24dcac5cf97d3d",
+      "slug": "ml-learning-theory-vc-dimension-9f24dcac5cf97d3d",
+      "path": "ML/learning theory/VC dimension.md",
+      "title": "VC dimension: the proof techniques",
+      "collection": "ML",
+      "digest": "89f929a54769cfc42bc68963efbcba00e70be05727f07ba0f4450619e10d54a7",
+      "snapshot": "d26ec033baa6fa2064005e509e67c2e8c8daa64c4b9b90677a9153b7e9e79cb3",
+      "words": 258,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "vc-dimension.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/ml-learning-theory-vc-dimension-9f24dcac5cf97d3d-1.svg",
+          "digest": "cd2275ffa97025d74c4dd61f5116fd8613f0932c55f1492abc2c7bdee3acaa44",
+          "alt": "Illustration 1 for VC dimension: the proof techniques"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-optimization-backpropagation-and-reverse-mode-77a8b22e4a0be1c3",
+      "slug": "ml-optimization-backpropagation-and-reverse-mode-77a8b22e4a0be1c3",
+      "path": "ML/optimization/Backpropagation and reverse mode.md",
+      "title": "Backpropagation and reverse mode: the chain rule, multiplied in the right order",
+      "collection": "ML",
+      "digest": "1126bb4c5445519a0cbe850c47800e5a30301d63b4fefe7c4c608b6b18f5adb8",
+      "snapshot": "df9e13c3a91ab294d3f72ac539451febb3d57af099212f2b4cb1676cf01647c1",
+      "words": 1868,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "backpropagation-reverse-mode.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/ml-optimization-backpropagation-and-reverse-mode-77a8b22e4a0be1c3-1.svg",
+          "digest": "a051b70b17bf90cca60eb5cc3e8784be435c9dc1faf2c4c855cf1f54719566c8",
+          "alt": "Illustration 1 for Backpropagation and reverse mode: the chain rule, multiplied in the right order"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-optimization-conditioning-and-preconditioning-f12d2521169cc443",
+      "slug": "ml-optimization-conditioning-and-preconditioning-f12d2521169cc443",
+      "path": "ML/optimization/Conditioning and preconditioning.md",
+      "title": "Conditioning and preconditioning: ill-conditioning is a coordinate problem",
+      "collection": "ML",
+      "digest": "11bfc8d634a00bfcce5f02bfcbc5662716b2e49caee85f1bfcffd27c0440ae84",
+      "snapshot": "d14a2154a498c5b093464f256eb3f7ba7d804699530cef2d0f3d6360a80fedab",
+      "words": 1692,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "conditioning-and-preconditioning.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/ml-optimization-conditioning-and-preconditioning-f12d2521169cc443-1.svg",
+          "digest": "f7a60705353b94dcbbcfd9e3ba60956f32f47f02279b272b812f715a824572d9",
+          "alt": "Illustration 1 for Conditioning and preconditioning: ill-conditioning is a coordinate problem"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-optimization-implicit-acceleration-by-overparameterization-0e73ef7e4a10a49e",
+      "slug": "ml-optimization-implicit-acceleration-by-overparameterization-0e73ef7e4a10a49e",
+      "path": "ML/optimization/Implicit acceleration by overparameterization.md",
+      "title": "Implicit acceleration by overparameterization: depth is an optimizer you didn't ask for",
+      "collection": "ML",
+      "digest": "038c0e89bf757012f8531a500bb1af6f1d4c634e9de015341ea7dd629d629176",
+      "snapshot": "e1837ea30a0537761848b8288472a6ed0396544e8904a638b8e6e44d79768c5a",
+      "words": 1461,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "implicit-acceleration.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/ml-optimization-implicit-acceleration-by-overparameterization-0e73ef7e4a10a49e-1.svg",
+          "digest": "c205c14ab96b47a36a3cab871663b80f588408038c35403e2f876a331e83b5e0",
+          "alt": "Illustration 1 for Implicit acceleration by overparameterization: depth is an optimizer you didn't ask for"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-optimization-sgd-momentum-and-adam-591c8aba27e123b8",
+      "slug": "ml-optimization-sgd-momentum-and-adam-591c8aba27e123b8",
+      "path": "ML/optimization/SGD momentum and Adam.md",
+      "title": "SGD, momentum and Adam: noise, averages, and a ruler per coordinate",
+      "collection": "ML",
+      "digest": "e99b71666a50b992765136678563a3e3857f30fe61d3b87f7acb229ef63db6de",
+      "snapshot": "3e0c1fa969a243c1136b3fd6970918be335e46e367434a7cd871d45a6a98d763",
+      "words": 2623,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "sgd-momentum-adam.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/ml-optimization-sgd-momentum-and-adam-591c8aba27e123b8-1.svg",
+          "digest": "190602519be826df702d54b81f28bc4497ea9a3fde26d858a7c12b24f4e67bda",
+          "alt": "Illustration 1 for SGD, momentum and Adam: noise, averages, and a ruler per coordinate"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-transformers-attention-8ab5a4bc5d836534",
+      "slug": "ml-transformers-attention-8ab5a4bc5d836534",
+      "path": "ML/transformers/Attention.md",
+      "title": "Attention: a soft dictionary lookup",
+      "collection": "ML",
+      "digest": "1d5b3421737195c50819932e26c87c689ddc17c41a3f65c73af09614be8a3051",
+      "snapshot": "dd644ecc58ea4b2702342e523ce117614b4f7f7047beca5c071e0b247e774206",
+      "words": 242,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "attention.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/ml-transformers-attention-8ab5a4bc5d836534-1.svg",
+          "digest": "3139c5e371c63b36b95328f8fb1d15677fe94dc815f3668328853ded1da477a1",
+          "alt": "Illustration 1 for Attention: a soft dictionary lookup"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-transformers-multi-head-attention-b6925b279050a298",
+      "slug": "ml-transformers-multi-head-attention-b6925b279050a298",
+      "path": "ML/transformers/Multi-head attention.md",
+      "title": "Multi-head attention: many questions at once",
+      "collection": "ML",
+      "digest": "f2cb67127d9df65da54fdf951be7e6bb2691fd4898991d7737e92fc10e995e1f",
+      "snapshot": "d5ff0e0e2da16f30a1991c668e69d9d485f667a22b08aff5ca5d2079ef971b1e",
+      "words": 255,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "multihead.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/ml-transformers-multi-head-attention-b6925b279050a298-1.svg",
+          "digest": "0756926e23076f7d10b58e94c8f0554b70a95884a2564ba06ae5437ff39e7087",
+          "alt": "Illustration 1 for Multi-head attention: many questions at once"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "ml-transformers-rope-0e04a4f600ab331f",
+      "slug": "ml-transformers-rope-0e04a4f600ab331f",
+      "path": "ML/transformers/RoPE.md",
+      "title": "RoPE: position as a rotation",
+      "collection": "ML",
+      "digest": "664be87cb8035f996193d6629cb00c1c05666252813fad51f011cad6560d94b1",
+      "snapshot": "0505d11e39e31002cfcfae91c41ff3fe23f7781ef2528427564a94c060b07132",
+      "words": 233,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "rope.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/ml-transformers-rope-0e04a4f600ab331f-1.svg",
+          "digest": "b0858ff59bc9353e8e252a04a13f8dc218cc203d71401a9e1a304c6dd80994a0",
+          "alt": "Illustration 1 for RoPE: position as a rotation"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-notation-and-conventions-ca9daf73fdd712e7",
+      "slug": "math-notation-and-conventions-ca9daf73fdd712e7",
+      "path": "Math/Notation and conventions.md",
+      "title": "Notation and conventions",
+      "collection": "Math",
+      "digest": "5e8cb2066bd1f2c08b8eb3d27097b2c1c07924be023cc9d72c8636f96f855e09",
+      "snapshot": "5e8cb2066bd1f2c08b8eb3d27097b2c1c07924be023cc9d72c8636f96f855e09",
+      "words": 460,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-riemann-hypothesis-75e0ea8359826b9d",
+      "slug": "math-riemann-hypothesis-75e0ea8359826b9d",
+      "path": "Math/Riemann hypothesis.md",
+      "title": "1. Zeta function",
+      "collection": "Math",
+      "digest": "6cd692cebeeaf78c2358ec616b9b17117e25040e8ff4206b044cb027440cc808",
+      "snapshot": "6cd692cebeeaf78c2358ec616b9b17117e25040e8ff4206b044cb027440cc808",
+      "words": 110,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-calculus-convexity-and-constrained-optimization-9bf8dabff7496aba",
+      "slug": "math-calculus-convexity-and-constrained-optimization-9bf8dabff7496aba",
+      "path": "Math/calculus/Convexity and constrained optimization.md",
+      "title": "Convexity and constrained optimization: the downhill arrow hits a fence",
+      "collection": "Math",
+      "digest": "ff702dfa8a21a37cd83dabc69295fdbb848cdf2f9559f3d8735f82356c55ed3c",
+      "snapshot": "c35b3cec3c4664dd3a128963b48779d4db315b936a2416563eab01953e48e858",
+      "words": 1637,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "convexity-and-constrained-optimization.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-calculus-convexity-and-constrained-optimization-9bf8dabff7496aba-1.svg",
+          "digest": "a8ac53ff4c4cdb6cb12deae34f20ba5ac0dcba0c90f9788240e6b715f42840de",
+          "alt": "Illustration 1 for Convexity and constrained optimization: the downhill arrow hits a fence"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-calculus-gaussian-integral-e5568edb5f623322",
+      "slug": "math-calculus-gaussian-integral-e5568edb5f623322",
+      "path": "Math/calculus/Gaussian integral.md",
+      "title": "Gaussian integral: a circle hiding in a bell curve",
+      "collection": "Math",
+      "digest": "1837975f2282f041ee7ca1b11209264818e7799d8cda3496145e717541ab5691",
+      "snapshot": "22aabda5e7ec667fce50d04a43c542adf00ebeac3a8709e8aa184d934eac3c50",
+      "words": 346,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "gaussian-integral.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-calculus-gaussian-integral-e5568edb5f623322-1.svg",
+          "digest": "c68a8f9a0edd9f70058ba12d280519c4e177ffba9f3db9a7ce8ee9323e3156b7",
+          "alt": "Illustration 1 for Gaussian integral: a circle hiding in a bell curve"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-calculus-integrals-48a1ae521cc287d6",
+      "slug": "math-calculus-integrals-48a1ae521cc287d6",
+      "path": "Math/calculus/Integrals.md",
+      "title": "Integrals: derivatives, read backwards",
+      "collection": "Math",
+      "digest": "33bcb56bcdefb3b179ccbbb72074b095bd927b54be7c93b68dd273ec401b6525",
+      "snapshot": "7b889bf61b1cd6bf3722ee6df411ee0a499ffac0e52c485859ee934d33dc0066",
+      "words": 352,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "integrals.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-calculus-integrals-48a1ae521cc287d6-1.svg",
+          "digest": "107e1d5d896bb6911baddf69fde8521204b5b7cde0710c5eb1ddde5d877c550b",
+          "alt": "Illustration 1 for Integrals: derivatives, read backwards"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-calculus-integration-by-parts-fd2e80244636a995",
+      "slug": "math-calculus-integration-by-parts-fd2e80244636a995",
+      "path": "Math/calculus/Integration by parts.md",
+      "title": "Integration by parts: the product rule, read backwards",
+      "collection": "Math",
+      "digest": "07640450562536b6c517eb20f045ba427b60c3c4c01cc1d829f4bdbd1f6ab070",
+      "snapshot": "b0ab3132f9289b14b1ee570eb967234d3e9aadf72b5c24bb4934f752a2fb8add",
+      "words": 417,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "integration-by-parts.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-calculus-integration-by-parts-fd2e80244636a995-1.svg",
+          "digest": "85ba67ef9da50e53e988d90bd4ab4d3ad886c96e641c63a823d7c0340e1d51c6",
+          "alt": "Illustration 1 for Integration by parts: the product rule, read backwards"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-calculus-logarithm-fe3ff67a8cdc95b7",
+      "slug": "math-calculus-logarithm-fe3ff67a8cdc95b7",
+      "path": "Math/calculus/Logarithm.md",
+      "title": "Logarithm: one rule, one curve on a dial",
+      "collection": "Math",
+      "digest": "1a6bdc450ed6cc9fadea3c67ecb816882b1a26c4819e324cc9c34032790ef2f4",
+      "snapshot": "2cc31f91424c9990eb4632782dffaedd1b5ea7037964106851697a9f1200d9d3",
+      "words": 529,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "logarithm.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-calculus-logarithm-fe3ff67a8cdc95b7-1.svg",
+          "digest": "57c2114e0d984e089e61ceb1ee12cf9af2a552cdd112da052e3c943c85ef1a2d",
+          "alt": "Illustration 1 for Logarithm: one rule, one curve on a dial"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-calculus-taylor-expansion-and-error-260f96adb4ad8efb",
+      "slug": "math-calculus-taylor-expansion-and-error-260f96adb4ad8efb",
+      "path": "Math/calculus/Taylor expansion and error.md",
+      "title": "Taylor expansion and error: same tilt here, wildly different height there",
+      "collection": "Math",
+      "digest": "977fe776afa841dd1c08b8c7069b3b8cd3f0f5626d095d76c4dde683b6d715ab",
+      "snapshot": "755046af4b28c336dd17f1c979cc37242c381a583e44525d6eae58bf9eb209af",
+      "words": 1498,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "taylor-expansion-and-error.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-calculus-taylor-expansion-and-error-260f96adb4ad8efb-1.svg",
+          "digest": "30fa98f846c6912c1aeac3bfcb786485aab634d55c3ba135471304c835560f44",
+          "alt": "Illustration 1 for Taylor expansion and error: same tilt here, wildly different height there"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-calculus-u-substitution-2f03b10ce0422ae1",
+      "slug": "math-calculus-u-substitution-2f03b10ce0422ae1",
+      "path": "Math/calculus/u-substitution.md",
+      "title": "u-substitution: the chain rule, read backwards",
+      "collection": "Math",
+      "digest": "a394c8c670c154ab09b197bb9732580de458aa45e862fd5803f74759113adbf3",
+      "snapshot": "8f6bcef294a05854236f066854a2681f3b1b970d0ea237ca2cef101b5fc03f93",
+      "words": 364,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "u-substitution.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-calculus-u-substitution-2f03b10ce0422ae1-1.svg",
+          "digest": "5e8860389349f95733a0df258bc4a03352c7c7f4d6db077248093a22d9572866",
+          "alt": "Illustration 1 for u-substitution: the chain rule, read backwards"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-complex-analysis-euler-s-formula-b4641d0e3f1eba6c",
+      "slug": "math-complex-analysis-euler-s-formula-b4641d0e3f1eba6c",
+      "path": "Math/complex analysis/Euler's formula.md",
+      "title": "Euler's formula: e^(iθ) is a place you walk to",
+      "collection": "Math",
+      "digest": "8b67c9d2679e725913e6ec639cd6b3ddba0131676bc2a15c54a739489b811900",
+      "snapshot": "8c81826a85c3cf7413f7d78382b982304504478aedefbe7713e196cbf9f10cb0",
+      "words": 357,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "euler-formula.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-complex-analysis-euler-s-formula-b4641d0e3f1eba6c-1.svg",
+          "digest": "b8babc93a47f3f45d243ae885a928cd28a10c521196e01c5ff2be967881a50a6",
+          "alt": "Illustration 1 for Euler's formula: e^(iθ) is a place you walk to"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-differential-equations-graph-heat-flow-8ae98deca7f55ac5",
+      "slug": "math-differential-equations-graph-heat-flow-8ae98deca7f55ac5",
+      "path": "Math/differential equations/Graph heat flow.md",
+      "title": "Heat flow on a graph (why GNNs over-smooth)",
+      "collection": "Math",
+      "digest": "067b44662d6528f372b8772c840c5682ea862abf36a49fa933abfba9502d2062",
+      "snapshot": "8a5e9e453363926ba0cc7e472c578c0dcb19e33e3f9240d61fa45e029e0eae73",
+      "words": 314,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "graph-diffusion.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-differential-equations-graph-heat-flow-8ae98deca7f55ac5-1.svg",
+          "digest": "4f99aad8d0f7a12dea1b8942f149920e5050a792d8be5fa73181dc4952a1b40e",
+          "alt": "Illustration 1 for Heat flow on a graph (why GNNs over-smooth)"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-differential-equations-linear-systems-and-euler-stability-0feb7255dff66057",
+      "slug": "math-differential-equations-linear-systems-and-euler-stability-0feb7255dff66057",
+      "path": "Math/differential equations/Linear systems and Euler stability.md",
+      "title": "Linear systems and Euler stability: the matrix decides, then the step size decides again",
+      "collection": "Math",
+      "digest": "7fd252f4534dc8a03ea59e29e09e6a8306bd7f25ec6a7a8c9fc4a2b024ecac87",
+      "snapshot": "3474792d4455c3144be9f5415f55034372f00fc793be388f90144bf54896348b",
+      "words": 1911,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "linear-systems-euler-stability.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-differential-equations-linear-systems-and-euler-stability-0feb7255dff66057-1.svg",
+          "digest": "daf2a77cb617ff453ee61d394229e1c350b53b6e7b685caecbe13a7a84af0eef",
+          "alt": "Illustration 1 for Linear systems and Euler stability: the matrix decides, then the step size decides again"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-group-theory-group-theory-numbers-as-actions-8230e2424763e491",
+      "slug": "math-group-theory-group-theory-numbers-as-actions-8230e2424763e491",
+      "path": "Math/group theory/Group theory - numbers as actions.md",
+      "title": "Group theory: numbers as actions",
+      "collection": "Math",
+      "digest": "0dcfde2442ce4e99c70efdfc4e09957baaa96e69a02fefae48bdbb2848b0ef33",
+      "snapshot": "0dcfde2442ce4e99c70efdfc4e09957baaa96e69a02fefae48bdbb2848b0ef33",
+      "words": 1072,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-group-theory-group-theory-numbers-as-actions-8230e2424763e491-1.svg",
+          "digest": "c1289ebf08311ba1e5475df4ea3200ca3f0958d5bb605413ff6b97017075adfc",
+          "alt": "Illustration 1 for Group theory: numbers as actions"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-group-theory-permutations-and-dihedral-symmetry-eafe32489ec52d27",
+      "slug": "math-group-theory-permutations-and-dihedral-symmetry-eafe32489ec52d27",
+      "path": "Math/group theory/Permutations and dihedral symmetry.md",
+      "title": "Permutations and dihedral symmetry: a shuffle is a group element, its cycles are its fingerprint",
+      "collection": "Math",
+      "digest": "5fca065b6dc63ad67f1a1054830f83444e402c09875e7feaf1935b7437626612",
+      "snapshot": "92792a58f1a24d95957f9bdcb32089e7ac5fc90a5c0356a7a3f791ee46489f90",
+      "words": 2605,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "permutations-dihedral.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-group-theory-permutations-and-dihedral-symmetry-eafe32489ec52d27-1.svg",
+          "digest": "7ac6c3860d087b29003999d1614f65e24f37dd425e7e79b86279b28a08603524",
+          "alt": "Illustration 1 for Permutations and dihedral symmetry: a shuffle is a group element, its cycles are its fingerprint"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-group-theory-subgroups-cyclic-groups-and-orders-432d75dccf099936",
+      "slug": "math-group-theory-subgroups-cyclic-groups-and-orders-432d75dccf099936",
+      "path": "Math/group theory/Subgroups cyclic groups and orders.md",
+      "title": "Subgroups, cyclic groups and orders: a closed little world has to tile the big one",
+      "collection": "Math",
+      "digest": "4fd3187de9826c37cc06cfbb12bcc2c5d7fdc029ddddde32141879edc289b500",
+      "snapshot": "b0df2653d845fe86ec4b85ff118c83cfd1f788b52df5ac8e728e7bd362b5705a",
+      "words": 1965,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "subgroups-cyclic-orders.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-group-theory-subgroups-cyclic-groups-and-orders-432d75dccf099936-1.svg",
+          "digest": "9220a93a8ae5d9d4200953d75558f23c688ada7b8aa7124340aa03c1287b9792",
+          "alt": "Illustration 1 for Subgroups, cyclic groups and orders: a closed little world has to tile the big one"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-information-theory-entropy-cross-entropy-and-kl-b85661b6ad95b3e5",
+      "slug": "math-information-theory-entropy-cross-entropy-and-kl-b85661b6ad95b3e5",
+      "path": "Math/information theory/Entropy cross-entropy and KL.md",
+      "title": "Entropy cross-entropy and KL: same traffic, different bill",
+      "collection": "Math",
+      "digest": "adc77880b4a0e14b719f74d51c5ec14065081e5f9660ce42fcd1087efcd23c2b",
+      "snapshot": "4d896dd2a5cfbae62cf39098d0f07ae07241fe78564fa0b05d3b003709684465",
+      "words": 1348,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "entropy-cross-entropy-and-kl.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-information-theory-entropy-cross-entropy-and-kl-b85661b6ad95b3e5-1.svg",
+          "digest": "ae006181f84ec5957f745005f55f020d0661d368acd204e5c3ce91ccf4ff564f",
+          "alt": "Illustration 1 for Entropy cross-entropy and KL: same traffic, different bill"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-linear-algebra-discrete-fourier-transform-191f0d432ba82322",
+      "slug": "math-linear-algebra-discrete-fourier-transform-191f0d432ba82322",
+      "path": "Math/linear algebra/Discrete Fourier Transform.md",
+      "title": "Discrete Fourier Transform",
+      "collection": "Math",
+      "digest": "1642d538e51a65ffc5764eb85e7f95189bc0a909c204a499e0b39e9e59e3e281",
+      "snapshot": "1642d538e51a65ffc5764eb85e7f95189bc0a909c204a499e0b39e9e59e3e281",
+      "words": 95,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-linear-algebra-gram-matrix-1e5ac4b8b5848f29",
+      "slug": "math-linear-algebra-gram-matrix-1e5ac4b8b5848f29",
+      "path": "Math/linear algebra/Gram matrix.md",
+      "title": "Gram matrix: the table of every dot product",
+      "collection": "Math",
+      "digest": "60893c88d90d29f38e19403de3d39c3e74b0430b54415968b369af1af2eecd29",
+      "snapshot": "b638bb89bb3208e2043f2942477be2e725f3500024d7c6eabb35114873715bd2",
+      "words": 1945,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "gram-matrix.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-linear-algebra-gram-matrix-1e5ac4b8b5848f29-1.svg",
+          "digest": "4613c419ca1ea31cbb4c107999a8db35beb0f42293038b51506233be2f1bb62a",
+          "alt": "Illustration 1 for Gram matrix: the table of every dot product"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-linear-algebra-graph-laplacian-7c7883219851aec6",
+      "slug": "math-linear-algebra-graph-laplacian-7c7883219851aec6",
+      "path": "Math/linear algebra/Graph Laplacian.md",
+      "title": "Graph Laplacian: cutting a graph with an eigenvector",
+      "collection": "Math",
+      "digest": "e159ba2175901b7926436abf113d82320c3d1710620095d1bd21ad61581b9a95",
+      "snapshot": "8fe1ff1b7f5c644ccb7ba70fdfb8a33dc6df4a01804bc1950abca28c7f3fa560",
+      "words": 225,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "graph-laplacian.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-linear-algebra-graph-laplacian-7c7883219851aec6-1.svg",
+          "digest": "5ccf4a523c3c619d1915699d142dd4c48d3aef0addb532fe20baba9b9020f50e",
+          "alt": "Illustration 1 for Graph Laplacian: cutting a graph with an eigenvector"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-linear-algebra-p-norms-lebesgue-norms-f09eee2e797f7d85",
+      "slug": "math-linear-algebra-p-norms-lebesgue-norms-f09eee2e797f7d85",
+      "path": "Math/linear algebra/P-norms (Lebesgue norms).md",
+      "title": "P-norms (Lebesgue norms)",
+      "collection": "Math",
+      "digest": "a22a9e8105939f2cfd2f95a33fe4f0d0dc5bf64eb1a5a8d8e993c2de6df9f00c",
+      "snapshot": "a22a9e8105939f2cfd2f95a33fe4f0d0dc5bf64eb1a5a8d8e993c2de6df9f00c",
+      "words": 304,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-linear-algebra-pca-widest-shadow-d68b9ac4b60d9131",
+      "slug": "math-linear-algebra-pca-widest-shadow-d68b9ac4b60d9131",
+      "path": "Math/linear algebra/PCA - widest shadow.md",
+      "title": "PCA: the direction of the widest shadow",
+      "collection": "Math",
+      "digest": "edec1eda2741e15f3b5e94fb3e8a7648057d0735b2dcd33027e0ed15668b9f3d",
+      "snapshot": "fdb4345291a90fe00fb3288bf4b05b2deae02bbb6c4ee393bd9b7751bef030f6",
+      "words": 176,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "pca.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-linear-algebra-pca-widest-shadow-d68b9ac4b60d9131-1.svg",
+          "digest": "dbf53c0af80a03957295633998642ffab7cafa6b85f5d69f00f36565824c5bf4",
+          "alt": "Illustration 1 for PCA: the direction of the widest shadow"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-linear-algebra-pca-84b042ec0799a773",
+      "slug": "math-linear-algebra-pca-84b042ec0799a773",
+      "path": "Math/linear algebra/PCA.md",
+      "title": "Principal Component Analysis",
+      "collection": "Math",
+      "digest": "713331eeeb3e02f01d8321de0435e5060a4768b99ef038544175b9ada5a73780",
+      "snapshot": "713331eeeb3e02f01d8321de0435e5060a4768b99ef038544175b9ada5a73780",
+      "words": 594,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-linear-algebra-positive-definite-0ce7c57e3856d0b2",
+      "slug": "math-linear-algebra-positive-definite-0ce7c57e3856d0b2",
+      "path": "Math/linear algebra/Positive Definite.md",
+      "title": "Positive Definite",
+      "collection": "Math",
+      "digest": "eb4fe78b35df8ef453f8378e9843b20ec46aa05b816243c9b0717edfc3014bad",
+      "snapshot": "eb4fe78b35df8ef453f8378e9843b20ec46aa05b816243c9b0717edfc3014bad",
+      "words": 66,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "math-linear-algebra-qr-svd-and-numerical-least-squares-bd46075cf73eaff8",
+      "slug": "math-linear-algebra-qr-svd-and-numerical-least-squares-bd46075cf73eaff8",
+      "path": "Math/linear algebra/QR SVD and numerical least squares.md",
+      "title": "QR, SVD and numerical least squares: orthogonal moves are free",
+      "collection": "Math",
+      "digest": "e788510135bf6817eb30e01c0d2dd09380733a3abbd4101b09c92ac2b9ae2769",
+      "snapshot": "c634677b999fbef7d7395d6150bb03031747f7dd2f81e5bc544d8bcf7bf91cc2",
+      "words": 1824,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [
+        "qr-svd-least-squares.mp4"
+      ],
+      "drawings": [
+        {
+          "file": "notes/drawings/math-linear-algebra-qr-svd-and-numerical-least-squares-bd46075cf73eaff8-1.svg",
+          "digest": "813354d0312e5c423e9e50384bd304bb9308e261d0da7f7336eb136ccb8a84b6",
+          "alt": "Illustration 1 for QR, SVD and numerical least squares: orthogonal moves are free"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "opt-research-notes-combinatorial-interpretability-3f005f0d1216715e",
+      "slug": "opt-research-notes-combinatorial-interpretability-3f005f0d1216715e",
+      "path": "Opt-research/notes/COMBINATORIAL INTERPRETABILITY.md",
+      "title": "Towards Combinatorial Interpretability of Neural Computation",
+      "collection": "Opt-research",
+      "digest": "f5fb833f8615e8da9fc39ae0ae2d143a90cd9d8d405e2b7f61e77fabcc9f335d",
+      "snapshot": "f5fb833f8615e8da9fc39ae0ae2d143a90cd9d8d405e2b7f61e77fabcc9f335d",
+      "words": 5883,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "opt-research-notes-complexity-of-neural-computation-in-superposition-1415fe5d4a95ddb2",
+      "slug": "opt-research-notes-complexity-of-neural-computation-in-superposition-1415fe5d4a95ddb2",
+      "path": "Opt-research/notes/COMPLEXITY OF NEURAL COMPUTATION IN SUPERPOSITION.md",
+      "title": "ON THE COMPLEXITY OF NEURAL COMPUTATION IN SUPERPOSITION",
+      "collection": "Opt-research",
+      "digest": "8010a8dd2864a36894225aaa34b29c76c32fdd19890fa5c529e76ea97bd0bf27",
+      "snapshot": "8010a8dd2864a36894225aaa34b29c76c32fdd19890fa5c529e76ea97bd0bf27",
+      "words": 3451,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "opt-research-notes-explain-grokking-circuit-efficiency-0fc0f92b2409990c",
+      "slug": "opt-research-notes-explain-grokking-circuit-efficiency-0fc0f92b2409990c",
+      "path": "Opt-research/notes/EXPLAIN GROKKING CIRCUIT EFFICIENCY.md",
+      "title": "EXPLAINING GROKKING THROUGH CIRCUIT EFFICIENCY",
+      "collection": "Opt-research",
+      "target": {
+        "type": "paper",
+        "id": "grokking-circuit-efficiency"
+      },
+      "digest": "3b899ce51c2ce7a53844e1c5cceaa4578035ee627359cf07e98727147d5dc0a0",
+      "snapshot": "3b899ce51c2ce7a53844e1c5cceaa4578035ee627359cf07e98727147d5dc0a0",
+      "words": 2068,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "opt-research-notes-feature-learning-beyond-lazy-rich-f053ffc3c5499600",
+      "slug": "opt-research-notes-feature-learning-beyond-lazy-rich-f053ffc3c5499600",
+      "path": "Opt-research/notes/FEATURE LEARNING BEYOND LAZY-RICH.md",
+      "title": "FEATURE LEARNING BEYOND THE LAZY-RICH DICHOTOMY: INSIGHTS FROM REPRESENTATIONAL GEOMETRY",
+      "collection": "Opt-research",
+      "digest": "ecd797fe04903ff12d9738635128e4c8190fb86a7d0f839a934bd550afb1570e",
+      "snapshot": "ecd797fe04903ff12d9738635128e4c8190fb86a7d0f839a934bd550afb1570e",
+      "words": 5114,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "opt-research-notes-geometry-of-generalization-18d1993f7d701335",
+      "slug": "opt-research-notes-geometry-of-generalization-18d1993f7d701335",
+      "path": "Opt-research/notes/GEOMETRY OF GENERALIZATION.md",
+      "title": "ON THE GEOMETRY OF GENERALIZATION AND MEMORIZATION IN DEEP NEURAL NETWORK",
+      "collection": "Opt-research",
+      "target": {
+        "type": "paper",
+        "id": "memorization-geometry"
+      },
+      "digest": "242debed4de14f96ffd415f7f7722d7e6098bc92c592a34cc784bb6ce70f4ab3",
+      "snapshot": "242debed4de14f96ffd415f7f7722d7e6098bc92c592a34cc784bb6ce70f4ab3",
+      "words": 2734,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "opt-research-notes-lmc-29bc0617017efdab",
+      "slug": "opt-research-notes-lmc-29bc0617017efdab",
+      "path": "Opt-research/notes/LMC.md",
+      "title": "LINEAR MODE CONNECTIVITY AND THE LOTTERY TICKET HYPOTHESIS",
+      "collection": "Opt-research",
+      "target": {
+        "type": "paper",
+        "id": "lmc"
+      },
+      "digest": "4c7cba9c58ca11a2eefdbe83272ba75ece77ab4eefb34c45b1e2246b946a0b3b",
+      "snapshot": "4c7cba9c58ca11a2eefdbe83272ba75ece77ab4eefb34c45b1e2246b946a0b3b",
+      "words": 2937,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "opt-research-notes-lth-b53e2d7e92905d09",
+      "slug": "opt-research-notes-lth-b53e2d7e92905d09",
+      "path": "Opt-research/notes/LTH.md",
+      "title": "THE LOTTERY TICKET HYPOTHESIS: FINDING SPARSE, TRAINABLE NEURAL NETWORKS",
+      "collection": "Opt-research",
+      "target": {
+        "type": "paper",
+        "id": "lth"
+      },
+      "digest": "70ba7d61fc12e19eee833b4f864f37392fbd45d2d29e3ae93269b634f4123a76",
+      "snapshot": "70ba7d61fc12e19eee833b4f864f37392fbd45d2d29e3ae93269b634f4123a76",
+      "words": 2007,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "opt-research-notes-measuring-intrinsic-dimension-34129fec4b927288",
+      "slug": "opt-research-notes-measuring-intrinsic-dimension-34129fec4b927288",
+      "path": "Opt-research/notes/MEASURING INTRINSIC DIMENSION.md",
+      "title": "MEASURING THEREACH  INTRINSIC DIMENSION OF OBJECTIVE LANDSCAPES",
+      "collection": "Opt-research",
+      "target": {
+        "type": "paper",
+        "id": "intrinsic-dimension"
+      },
+      "digest": "9ab4d16d0beff17c9c253742935566899fbaa61cf1a9a7c945a4155f7f04e548",
+      "snapshot": "9ab4d16d0beff17c9c253742935566899fbaa61cf1a9a7c945a4155f7f04e548",
+      "words": 3289,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "opt-research-notes-ntk-625306aee87fcd38",
+      "slug": "opt-research-notes-ntk-625306aee87fcd38",
+      "path": "Opt-research/notes/NTK.md",
+      "title": "NEURAL TANGENT KERNEL: CONVERGENCE AND GENERALIZATION IN NEURAL NETWORKS",
+      "collection": "Opt-research",
+      "target": {
+        "type": "paper",
+        "id": "ntk"
+      },
+      "digest": "ccfe6e4bafb33ad4ad1e1fa219597deb7b4f47117c611eaef6cba57ebd6e06af",
+      "snapshot": "ccfe6e4bafb33ad4ad1e1fa219597deb7b4f47117c611eaef6cba57ebd6e06af",
+      "words": 4327,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "opt-research-notes-on-the-mechanism-and-dynamics-of-modular-addition-0f92ca9c440506af",
+      "slug": "opt-research-notes-on-the-mechanism-and-dynamics-of-modular-addition-0f92ca9c440506af",
+      "path": "Opt-research/notes/ON THE MECHANISM AND DYNAMICS OF MODULAR ADDITION.md",
+      "title": "ON THE MECHANISM AND DYNAMICS OF MODULAR ADDITION: FOURIER FEATURES, LOTTERY TICKET, AND GROKKING",
+      "collection": "Opt-research",
+      "target": {
+        "type": "paper",
+        "id": "modular-addition"
+      },
+      "digest": "c9093719678d7518a3254344a91557d1fcb511ad4c7b59637d7b4cfdadcbb1e9",
+      "snapshot": "c9093719678d7518a3254344a91557d1fcb511ad4c7b59637d7b4cfdadcbb1e9",
+      "words": 3751,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "opt-research-notes-permutation-invariance-in-lmc-fbd3670b47d26d18",
+      "slug": "opt-research-notes-permutation-invariance-in-lmc-fbd3670b47d26d18",
+      "path": "Opt-research/notes/PERMUTATION INVARIANCE IN LMC.md",
+      "title": "THE ROLE OF PERMUTATION INVARIANCE IN LINEAR MODE CONNECTIVITY OF NEURAL NETWORKS",
+      "collection": "Opt-research",
+      "target": {
+        "type": "paper",
+        "id": "permutation-invariance"
+      },
+      "digest": "9be8c9ae0168f24b4d6ec41cc64bae4e6175dc6f7d8f787d4204e14a0b40cc77",
+      "snapshot": "9be8c9ae0168f24b4d6ec41cc64bae4e6175dc6f7d8f787d4204e14a0b40cc77",
+      "words": 1013,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "opt-research-notes-superposition-memorization-and-double-descent-9669cbb6c65d9457",
+      "slug": "opt-research-notes-superposition-memorization-and-double-descent-9669cbb6c65d9457",
+      "path": "Opt-research/notes/SUPERPOSITION, MEMORIZATION, AND DOUBLE DESCENT.md",
+      "title": "SUPERPOSITION, MEMORIZATION, AND DOUBLE DESCENT",
+      "collection": "Opt-research",
+      "target": {
+        "type": "paper",
+        "id": "superposition-double-descent"
+      },
+      "digest": "c61e1430a2b4a0425dc2ec5f27d54a3f7532cfdb07b3ca84a4140a819b307c8c",
+      "snapshot": "c61e1430a2b4a0425dc2ec5f27d54a3f7532cfdb07b3ca84a4140a819b307c8c",
+      "words": 1152,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "opt-research-notes-tms-5fece0d8c8d040b1",
+      "slug": "opt-research-notes-tms-5fece0d8c8d040b1",
+      "path": "Opt-research/notes/TMS.md",
+      "title": "TMS",
+      "collection": "Opt-research",
+      "digest": "3e2a92f71bca0b1a9f86e2f5f3511b14f7aa00f841cf6855987cb52e1ef52e83",
+      "snapshot": "3e2a92f71bca0b1a9f86e2f5f3511b14f7aa00f841cf6855987cb52e1ef52e83",
+      "words": 8179,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
+      "id": "opt-research-notes-understanding-dl-requires-rethinking-generalization-7714706b61849703",
+      "slug": "opt-research-notes-understanding-dl-requires-rethinking-generalization-7714706b61849703",
+      "path": "Opt-research/notes/UNDERSTANDING DL REQUIRES RETHINKING GENERALIZATION.md",
+      "title": "UNDERSTANDING DEEP LEARNING REQUIRES RE-THINKING GENERALIZATION",
+      "collection": "Opt-research",
+      "target": {
+        "type": "paper",
+        "id": "rethinking-generalization"
+      },
+      "digest": "6ea77c5923e75b9dd4bd2d8c8c3ba17a1f6131d8a3d660a91b6eb453624a7e33",
+      "snapshot": "6ea77c5923e75b9dd4bd2d8c8c3ba17a1f6131d8a3d660a91b6eb453624a7e33",
+      "words": 2623,
+      "approval": {
+        "basis": "batch-2026-11-29",
+        "date": "2026-11-29"
+      },
+      "videos": [],
+      "drawings": [],
+      "provenance": {
+        "preparation": "not established"
+      }
+    }
+  ],
+  "counts": {
+    "total": 63,
+    "Math": 24,
+    "ML": 25,
+    "Opt-research": 14
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "batchUsed": true,
+  "drawings": {
+    "ML/computing/NumPy broadcasting.md": [
+      {
+        "source": "0607366fd35eeba160c374280677eb0ac63a1f7948bc4da37725293867d59608",
+        "digest": "9215c4cfbdf63fec2ba420ce67b42d00759b5f137ed2b67a98052c2e5d9ff224"
+      }
+    ],
+    "ML/computing/Tensors.md": [
+      {
+        "source": "493f8d4e400dfb98efc221e50c87fb34d9ab0dbc2ddc5c661ff775e59056eff8",
+        "digest": "782fd6fe7c62d67483ede7a4f482c4a75cf3be5be4fc14baf7fae1932cb3afa8"
+      }
+    ],
+    "ML/deep learning/Initialization residual paths and normalization.md": [
+      {
+        "source": "2a7dc8a879dc2cd3b44bada3a75780b98162fcaceb7dccae28b9aad8298feaa2",
+        "digest": "3b2508d053ecb04094be9c3a790fc44d9b5db573d7f7449fb6d506dd98618c37"
+      }
+    ],
+    "ML/foundations/Empirical risk and generalization.md": [
+      {
+        "source": "ed9e8a629aeaf3de0dd15366be9cb1cf3d35adf7fde634caf4dfd34c0b6129a0",
+        "digest": "2b73e97a7ea1765c6c95530f80a962b3d42dc50263ecbde462147933b2d84f38"
+      }
+    ],
+    "ML/foundations/Gradient flow and spectral learning.md": [
+      {
+        "source": "d7065bee7dce407fcd11ce99637b8fce76aefca5ca74e2f22fd082b4c27cc04e",
+        "digest": "b68dc2991eb017bee31b4179e01898019fc509a9c5eb3ecc8a07b7b74ee4ffed"
+      }
+    ],
+    "ML/learning theory/NTK - tangent features.md": [
+      {
+        "source": "2e02ace366b89c3c17fe2ce17dbf386592fd87ae5f22abb8f40dc42a6915f97c",
+        "digest": "8aa892a38c1c5afbfd54db1726ffb09582ecd57cb3a706d73442b52d86b9788e"
+      }
+    ],
+    "ML/learning theory/VC dimension.md": [
+      {
+        "source": "a51a5a735f74b27e15a3d83d6377e70786daf75f3cdeefc8111b193dedeab870",
+        "digest": "cd2275ffa97025d74c4dd61f5116fd8613f0932c55f1492abc2c7bdee3acaa44"
+      }
+    ],
+    "ML/optimization/Backpropagation and reverse mode.md": [
+      {
+        "source": "aec54d1e2954ff52576545efc067b546de367a3266b2e96aab934d4d54da27f0",
+        "digest": "a051b70b17bf90cca60eb5cc3e8784be435c9dc1faf2c4c855cf1f54719566c8"
+      }
+    ],
+    "ML/optimization/Conditioning and preconditioning.md": [
+      {
+        "source": "dcfa35a3f57e6effca70b33a1d1ef16e4cd377460096d11fe5bd7b2ada1c0b0b",
+        "digest": "f7a60705353b94dcbbcfd9e3ba60956f32f47f02279b272b812f715a824572d9"
+      }
+    ],
+    "ML/optimization/Implicit acceleration by overparameterization.md": [
+      {
+        "source": "da718c191ec5b069b233d6589fd5db3473b7ad26fceef16e162d09a790bf1c9f",
+        "digest": "c205c14ab96b47a36a3cab871663b80f588408038c35403e2f876a331e83b5e0"
+      }
+    ],
+    "ML/optimization/SGD momentum and Adam.md": [
+      {
+        "source": "57870419772689df71bee96c077bed47b61e14c82a90810d3d6bafbfccd31524",
+        "digest": "190602519be826df702d54b81f28bc4497ea9a3fde26d858a7c12b24f4e67bda"
+      }
+    ],
+    "ML/transformers/Attention.md": [
+      {
+        "source": "323d33262349a9d557efa60fff0502f32c5f0762a3e543146ef4338c8f4ea3d6",
+        "digest": "3139c5e371c63b36b95328f8fb1d15677fe94dc815f3668328853ded1da477a1"
+      }
+    ],
+    "ML/transformers/Multi-head attention.md": [
+      {
+        "source": "94995075e7615d418b3b66b45b3765785a846de4deb1305a5abdd7e6bd25b5e5",
+        "digest": "0756926e23076f7d10b58e94c8f0554b70a95884a2564ba06ae5437ff39e7087"
+      }
+    ],
+    "ML/transformers/RoPE.md": [
+      {
+        "source": "fde355415ab60ca047316fbd57f4351544317e6a80b198dbb76d0f3af112a5a3",
+        "digest": "b0858ff59bc9353e8e252a04a13f8dc218cc203d71401a9e1a304c6dd80994a0"
+      }
+    ],
+    "Math/calculus/Convexity and constrained optimization.md": [
+      {
+        "source": "cbef9da7715e98bdbe75f1e4c1618124224d0f3fb12953f1cb7259f165c47832",
+        "digest": "a8ac53ff4c4cdb6cb12deae34f20ba5ac0dcba0c90f9788240e6b715f42840de"
+      }
+    ],
+    "Math/calculus/Gaussian integral.md": [
+      {
+        "source": "912c0c38aebb7e9aeb7b7531d7d47040a904be721430820a22e780f643c006e6",
+        "digest": "c68a8f9a0edd9f70058ba12d280519c4e177ffba9f3db9a7ce8ee9323e3156b7"
+      }
+    ],
+    "Math/calculus/Integrals.md": [
+      {
+        "source": "c6b94ed2deed486184ac7ebca99acbc2d26736077ff73c46110b8645b9d5c766",
+        "digest": "107e1d5d896bb6911baddf69fde8521204b5b7cde0710c5eb1ddde5d877c550b"
+      }
+    ],
+    "Math/calculus/Integration by parts.md": [
+      {
+        "source": "041a7028dab01409756852c4fe68ec0fb508f88dfb60bb0ac70900f865388bf3",
+        "digest": "85ba67ef9da50e53e988d90bd4ab4d3ad886c96e641c63a823d7c0340e1d51c6"
+      }
+    ],
+    "Math/calculus/Logarithm.md": [
+      {
+        "source": "2d9c02753554ded83e47d290d8da34ca0fa78cc05421d65417c30c4a5ef6bd2e",
+        "digest": "57c2114e0d984e089e61ceb1ee12cf9af2a552cdd112da052e3c943c85ef1a2d"
+      }
+    ],
+    "Math/calculus/Taylor expansion and error.md": [
+      {
+        "source": "54c0b01732c35d57999953eb59de7c1bd52b661a0d03f7baa323db7a3b773aff",
+        "digest": "30fa98f846c6912c1aeac3bfcb786485aab634d55c3ba135471304c835560f44"
+      }
+    ],
+    "Math/calculus/u-substitution.md": [
+      {
+        "source": "e3a91d2316cbd1bf7be429ed2d35edc5568185c672309a8e7941c87dbe5359f3",
+        "digest": "5e8860389349f95733a0df258bc4a03352c7c7f4d6db077248093a22d9572866"
+      }
+    ],
+    "Math/complex analysis/Euler's formula.md": [
+      {
+        "source": "3e2c286babcfec3e703f5a9f0690ec88353f0f08dea40cec67812a72f80da824",
+        "digest": "b8babc93a47f3f45d243ae885a928cd28a10c521196e01c5ff2be967881a50a6"
+      }
+    ],
+    "Math/differential equations/Graph heat flow.md": [
+      {
+        "source": "0680eda4c645996421896f81f17aa7a283195bc4c645e504529edaaedc0a484a",
+        "digest": "4f99aad8d0f7a12dea1b8942f149920e5050a792d8be5fa73181dc4952a1b40e"
+      }
+    ],
+    "Math/differential equations/Linear systems and Euler stability.md": [
+      {
+        "source": "b87fe6c9231562a74ee89c8ba96ac81f0076e7cd1229e5ba5cdb9d991ef6daa4",
+        "digest": "daf2a77cb617ff453ee61d394229e1c350b53b6e7b685caecbe13a7a84af0eef"
+      }
+    ],
+    "Math/group theory/Group theory - numbers as actions.md": [
+      {
+        "source": "8594744af416afd2b4e9712df827d60cec3c7d8fbae64f9d67a1f0426c7df26a",
+        "digest": "c1289ebf08311ba1e5475df4ea3200ca3f0958d5bb605413ff6b97017075adfc"
+      }
+    ],
+    "Math/group theory/Permutations and dihedral symmetry.md": [
+      {
+        "source": "c7025a7bd54e54fcfdaa02a3134bc52cb1ebd30821505509c57c0ef24869f17f",
+        "digest": "7ac6c3860d087b29003999d1614f65e24f37dd425e7e79b86279b28a08603524"
+      }
+    ],
+    "Math/group theory/Subgroups cyclic groups and orders.md": [
+      {
+        "source": "47c19e87376b5fdee6d77549e344d046c83cfcd673b5d2717fc841729fbbce98",
+        "digest": "9220a93a8ae5d9d4200953d75558f23c688ada7b8aa7124340aa03c1287b9792"
+      }
+    ],
+    "Math/information theory/Entropy cross-entropy and KL.md": [
+      {
+        "source": "3dd0414ae735fe38a30391b2cb75db7dd02fda1f737ddc30655b677db6a13bb0",
+        "digest": "ae006181f84ec5957f745005f55f020d0661d368acd204e5c3ce91ccf4ff564f"
+      }
+    ],
+    "Math/linear algebra/Gram matrix.md": [
+      {
+        "source": "e4b2494bd89a1c81dbd8a2ecfd1d05b3e5a0b11fb3ef168315ce0b4996ed073c",
+        "digest": "4613c419ca1ea31cbb4c107999a8db35beb0f42293038b51506233be2f1bb62a"
+      }
+    ],
+    "Math/linear algebra/Graph Laplacian.md": [
+      {
+        "source": "cf40fb89af5822fbae8087bd57e4563298669413cd513fa8e91de0d2fd2c3693",
+        "digest": "5ccf4a523c3c619d1915699d142dd4c48d3aef0addb532fe20baba9b9020f50e"
+      }
+    ],
+    "Math/linear algebra/PCA - widest shadow.md": [
+      {
+        "source": "82534ff35553d7c57f95ecfcabbfd667d916ff73abfb1e6c495ede263c4db364",
+        "digest": "dbf53c0af80a03957295633998642ffab7cafa6b85f5d69f00f36565824c5bf4"
+      }
+    ],
+    "Math/linear algebra/QR SVD and numerical least squares.md": [
+      {
+        "source": "081135d8aae598e8392338dd21405483182c39f18998162ceee17db70b629e9e",
+        "digest": "813354d0312e5c423e9e50384bd304bb9308e261d0da7f7336eb136ccb8a84b6"
+      }
+    ]
+  }
+}

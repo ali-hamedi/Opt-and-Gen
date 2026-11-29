@@ -1,0 +1,317 @@
+{
+  "ML/Datasets, Models and Phenomena.md": {
+    "digest": "94aca88f71ad23856fe2e9f18711a3bb995bc4e74cc1746a1315e02ed9710a7f",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/Double Descent.md": {
+    "digest": "0714dc4bc80c92d281b57bd059813dac18bf59cbef90d1febaecaf26fcd75c4e",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/Input encoding via random compression.md": {
+    "digest": "93f0ebfe4b6d2e2a90388abcbab8b28fdb3f9f6e197e43b3d1bfe74c0a4cb4dd",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/Manifold Capacity.md": {
+    "digest": "c0aeb65d6a98a15f0509ff1dceb766141ae1194e1ca5fbebf3745e54ad5f12f1",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/Random Features.md": {
+    "digest": "43dd64f429b19664cdb5ea0ae938199e8488b746ea43507ab83691b7e63dc950",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/Regularization.md": {
+    "digest": "f332ca30ca3ca1bff1814bc5c6783a85d6ce57b14dab87f8cc6bf70d761872f8",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/TERMINOLOGY.md": {
+    "digest": "bab2643ce0c05c8b7166cca23c2b0da8738ef9b53aa590c25ada274c04a8abdc",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/Weight Decay.md": {
+    "digest": "c07543287acae6cf0b18837427faa63d4cb5babdea2816cec2daf5a28521d504",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/computing/Asymptotic Complexity.md": {
+    "digest": "f090645b422a32eec48b7c70c402651653eecea9890138ba063696d0c9d18723",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/computing/NumPy broadcasting.md": {
+    "digest": "f30dc369a227e77cf8844c14013a69b257e355a112f50b0ab217e115f91adc8d",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/computing/Tensors.md": {
+    "digest": "e44a287fef5207a40035526895ae464d77fd9f4fb6a9a2723b13c92f603d8b10",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/deep learning/Initialization residual paths and normalization.md": {
+    "digest": "819315b80241e96fa22759817f88290e80d3e5e9293bb4863cc14d158c9b2b12",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/foundations/Empirical risk and generalization.md": {
+    "digest": "c0ef8bb1902c1ed205078af94664e25b880a3697e7609084bf8d92d8fa6388d5",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/foundations/Gradient flow and spectral learning.md": {
+    "digest": "4b3c43c0be9907fc9ed78b9623e747adb0e63a86f8eb4b2f5e959146006ec64f",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/learning theory/Model Complexity Measures.md": {
+    "digest": "6a3a03d74ef89f50c614870aea2e118c5563acdab03f6fce969751f9723775ba",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/learning theory/NTK - example.md": {
+    "digest": "3ecdc3a688198cd9836abe11bd9b01e5675391eeacc00bc28cc079c08aad476e",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/learning theory/NTK - tangent features.md": {
+    "digest": "7e086b9065b05b768685dc892fc4a9372fb9a1409d2d9feaca331dcd6ccc5c0f",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/learning theory/VC dimension.md": {
+    "digest": "89f929a54769cfc42bc68963efbcba00e70be05727f07ba0f4450619e10d54a7",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/optimization/Backpropagation and reverse mode.md": {
+    "digest": "1126bb4c5445519a0cbe850c47800e5a30301d63b4fefe7c4c608b6b18f5adb8",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/optimization/Conditioning and preconditioning.md": {
+    "digest": "11bfc8d634a00bfcce5f02bfcbc5662716b2e49caee85f1bfcffd27c0440ae84",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/optimization/Implicit acceleration by overparameterization.md": {
+    "digest": "038c0e89bf757012f8531a500bb1af6f1d4c634e9de015341ea7dd629d629176",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/optimization/SGD momentum and Adam.md": {
+    "digest": "e99b71666a50b992765136678563a3e3857f30fe61d3b87f7acb229ef63db6de",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/transformers/Attention.md": {
+    "digest": "1d5b3421737195c50819932e26c87c689ddc17c41a3f65c73af09614be8a3051",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/transformers/Multi-head attention.md": {
+    "digest": "f2cb67127d9df65da54fdf951be7e6bb2691fd4898991d7737e92fc10e995e1f",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "ML/transformers/RoPE.md": {
+    "digest": "664be87cb8035f996193d6629cb00c1c05666252813fad51f011cad6560d94b1",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/Notation and conventions.md": {
+    "digest": "5e8cb2066bd1f2c08b8eb3d27097b2c1c07924be023cc9d72c8636f96f855e09",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/Riemann hypothesis.md": {
+    "digest": "6cd692cebeeaf78c2358ec616b9b17117e25040e8ff4206b044cb027440cc808",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/calculus/Convexity and constrained optimization.md": {
+    "digest": "ff702dfa8a21a37cd83dabc69295fdbb848cdf2f9559f3d8735f82356c55ed3c",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/calculus/Gaussian integral.md": {
+    "digest": "1837975f2282f041ee7ca1b11209264818e7799d8cda3496145e717541ab5691",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/calculus/Integrals.md": {
+    "digest": "33bcb56bcdefb3b179ccbbb72074b095bd927b54be7c93b68dd273ec401b6525",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/calculus/Integration by parts.md": {
+    "digest": "07640450562536b6c517eb20f045ba427b60c3c4c01cc1d829f4bdbd1f6ab070",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/calculus/Logarithm.md": {
+    "digest": "1a6bdc450ed6cc9fadea3c67ecb816882b1a26c4819e324cc9c34032790ef2f4",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/calculus/Taylor expansion and error.md": {
+    "digest": "977fe776afa841dd1c08b8c7069b3b8cd3f0f5626d095d76c4dde683b6d715ab",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/calculus/u-substitution.md": {
+    "digest": "a394c8c670c154ab09b197bb9732580de458aa45e862fd5803f74759113adbf3",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/complex analysis/Euler's formula.md": {
+    "digest": "8b67c9d2679e725913e6ec639cd6b3ddba0131676bc2a15c54a739489b811900",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/differential equations/Graph heat flow.md": {
+    "digest": "067b44662d6528f372b8772c840c5682ea862abf36a49fa933abfba9502d2062",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/differential equations/Linear systems and Euler stability.md": {
+    "digest": "7fd252f4534dc8a03ea59e29e09e6a8306bd7f25ec6a7a8c9fc4a2b024ecac87",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/group theory/Group theory - numbers as actions.md": {
+    "digest": "0dcfde2442ce4e99c70efdfc4e09957baaa96e69a02fefae48bdbb2848b0ef33",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/group theory/Permutations and dihedral symmetry.md": {
+    "digest": "5fca065b6dc63ad67f1a1054830f83444e402c09875e7feaf1935b7437626612",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/group theory/Subgroups cyclic groups and orders.md": {
+    "digest": "4fd3187de9826c37cc06cfbb12bcc2c5d7fdc029ddddde32141879edc289b500",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/information theory/Entropy cross-entropy and KL.md": {
+    "digest": "adc77880b4a0e14b719f74d51c5ec14065081e5f9660ce42fcd1087efcd23c2b",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/linear algebra/Discrete Fourier Transform.md": {
+    "digest": "1642d538e51a65ffc5764eb85e7f95189bc0a909c204a499e0b39e9e59e3e281",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/linear algebra/Gram matrix.md": {
+    "digest": "60893c88d90d29f38e19403de3d39c3e74b0430b54415968b369af1af2eecd29",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/linear algebra/Graph Laplacian.md": {
+    "digest": "e159ba2175901b7926436abf113d82320c3d1710620095d1bd21ad61581b9a95",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/linear algebra/P-norms (Lebesgue norms).md": {
+    "digest": "a22a9e8105939f2cfd2f95a33fe4f0d0dc5bf64eb1a5a8d8e993c2de6df9f00c",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/linear algebra/PCA - widest shadow.md": {
+    "digest": "edec1eda2741e15f3b5e94fb3e8a7648057d0735b2dcd33027e0ed15668b9f3d",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/linear algebra/PCA.md": {
+    "digest": "713331eeeb3e02f01d8321de0435e5060a4768b99ef038544175b9ada5a73780",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/linear algebra/Positive Definite.md": {
+    "digest": "eb4fe78b35df8ef453f8378e9843b20ec46aa05b816243c9b0717edfc3014bad",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Math/linear algebra/QR SVD and numerical least squares.md": {
+    "digest": "e788510135bf6817eb30e01c0d2dd09380733a3abbd4101b09c92ac2b9ae2769",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Opt-research/notes/COMBINATORIAL INTERPRETABILITY.md": {
+    "digest": "f5fb833f8615e8da9fc39ae0ae2d143a90cd9d8d405e2b7f61e77fabcc9f335d",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Opt-research/notes/COMPLEXITY OF NEURAL COMPUTATION IN SUPERPOSITION.md": {
+    "digest": "8010a8dd2864a36894225aaa34b29c76c32fdd19890fa5c529e76ea97bd0bf27",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Opt-research/notes/EXPLAIN GROKKING CIRCUIT EFFICIENCY.md": {
+    "digest": "3b899ce51c2ce7a53844e1c5cceaa4578035ee627359cf07e98727147d5dc0a0",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Opt-research/notes/FEATURE LEARNING BEYOND LAZY-RICH.md": {
+    "digest": "ecd797fe04903ff12d9738635128e4c8190fb86a7d0f839a934bd550afb1570e",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Opt-research/notes/GEOMETRY OF GENERALIZATION.md": {
+    "digest": "242debed4de14f96ffd415f7f7722d7e6098bc92c592a34cc784bb6ce70f4ab3",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Opt-research/notes/LMC.md": {
+    "digest": "4c7cba9c58ca11a2eefdbe83272ba75ece77ab4eefb34c45b1e2246b946a0b3b",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Opt-research/notes/LTH.md": {
+    "digest": "70ba7d61fc12e19eee833b4f864f37392fbd45d2d29e3ae93269b634f4123a76",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Opt-research/notes/MEASURING INTRINSIC DIMENSION.md": {
+    "digest": "9ab4d16d0beff17c9c253742935566899fbaa61cf1a9a7c945a4155f7f04e548",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Opt-research/notes/NTK.md": {
+    "digest": "ccfe6e4bafb33ad4ad1e1fa219597deb7b4f47117c611eaef6cba57ebd6e06af",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Opt-research/notes/ON THE MECHANISM AND DYNAMICS OF MODULAR ADDITION.md": {
+    "digest": "c9093719678d7518a3254344a91557d1fcb511ad4c7b59637d7b4cfdadcbb1e9",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Opt-research/notes/PERMUTATION INVARIANCE IN LMC.md": {
+    "digest": "9be8c9ae0168f24b4d6ec41cc64bae4e6175dc6f7d8f787d4204e14a0b40cc77",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Opt-research/notes/SUPERPOSITION, MEMORIZATION, AND DOUBLE DESCENT.md": {
+    "digest": "c61e1430a2b4a0425dc2ec5f27d54a3f7532cfdb07b3ca84a4140a819b307c8c",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Opt-research/notes/TMS.md": {
+    "digest": "3e2a92f71bca0b1a9f86e2f5f3511b14f7aa00f841cf6855987cb52e1ef52e83",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  },
+  "Opt-research/notes/UNDERSTANDING DL REQUIRES RETHINKING GENERALIZATION.md": {
+    "digest": "6ea77c5923e75b9dd4bd2d8c8c3ba17a1f6131d8a3d660a91b6eb453624a7e33",
+    "basis": "batch-2026-11-29",
+    "date": "2026-11-29"
+  }
+}

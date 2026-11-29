@@ -1,0 +1,13 @@
+# Read-only media Worker. Deploy: npx wrangler@4 deploy --config workers/media/wrangler.toml
+# The Worker can only read the bucket (its code calls head/get only); it has
+# no secrets. Keys it serves come from src/allowlist.js, generated from
+# publication/media.yml by `npm run media:allowlist`.
+name = "opt-and-gen-media"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+preview_urls = false
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "opt-and-gen-media"

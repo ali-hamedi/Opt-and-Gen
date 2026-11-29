@@ -1,0 +1,359 @@
+/* Private workspace: a research instrument built on the public design system. */
+.workspace {
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 3vw, 2.5rem);
+}
+.ws-bar .ws-status {
+  margin-left: auto;
+}
+.ws-status {
+  font: 0.7rem var(--mono);
+  color: var(--muted);
+}
+.ws-layout {
+  display: grid;
+  grid-template-columns: minmax(16rem, 21rem) minmax(0, 1fr);
+  gap: 2.5rem;
+  padding-top: 1.75rem;
+}
+.ws-side {
+  position: sticky;
+  top: 1rem;
+  align-self: start;
+  max-height: calc(100vh - 2rem);
+  overflow: auto;
+  display: grid;
+  gap: 1.1rem;
+  padding-right: 0.5rem;
+}
+.ws-side .chips button {
+  font-size: 0.68rem;
+}
+.count {
+  color: var(--muted);
+  margin-left: 0.2rem;
+}
+[aria-pressed="true"] .count {
+  color: inherit;
+  opacity: 0.75;
+}
+.ws-results li + li {
+  border-top: 1px solid var(--rule);
+}
+.ws-results a {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.55rem 0.4rem 0.6rem;
+  text-decoration: none;
+}
+.ws-results a:hover .r-title {
+  text-decoration: underline;
+}
+.ws-results a[aria-current] {
+  background: var(--sel);
+  box-shadow: inset 2px 0 0 var(--accent);
+}
+.r-title {
+  font-size: 0.98rem;
+  line-height: 1.3;
+}
+.r-meta,
+.nb-meta,
+.nb-shelf {
+  font: 0.66rem var(--mono);
+  color: var(--muted);
+}
+.r-snippet {
+  font-size: 0.82rem;
+  color: var(--ink-2);
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.ws-main {
+  min-width: 0;
+  padding: 0;
+}
+.ws-main h1 {
+  font-size: clamp(2rem, 3.6vw, 3rem);
+  letter-spacing: -0.025em;
+}
+.ws-error {
+  color: var(--accent);
+  font: 0.8rem var(--mono);
+  margin-bottom: 1rem;
+}
+.ws-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.9rem;
+  margin-top: 0.8rem;
+}
+.ws-section {
+  margin-top: 2.5rem;
+}
+.ws-caveat {
+  max-width: 70ch;
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: -0.5rem 0 1rem;
+}
+.kind {
+  font: 0.66rem var(--mono);
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+.kind-Q,
+.kind-H,
+.kind-D,
+.kind-C,
+.kind-A,
+.kind-O,
+.kind-PRE,
+.kind-POST {
+  color: var(--accent);
+}
+.ws-note .reading {
+  margin-top: 0;
+}
+
+/* neighbourhood */
+.neighbourhood {
+  margin: 0;
+}
+.nb-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(11rem, 0.8fr) minmax(0, 1fr);
+  gap: 0 4.5rem;
+  align-items: start;
+  padding: 0.5rem 0 1rem;
+}
+.nb-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.nb-line {
+  fill: none;
+  stroke: var(--faint);
+  stroke-width: 1;
+}
+.nb-line.is-marker {
+  stroke: var(--accent);
+  stroke-width: 1.4;
+}
+.nb-line.is-embed {
+  stroke-dasharray: 2 3;
+}
+.nb-line.is-missing {
+  stroke-dasharray: 4 4;
+  stroke: var(--accent);
+  opacity: 0.6;
+}
+.nb-col h3 {
+  font: 0.66rem var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+.nb-col h3 span {
+  margin-left: 0.4rem;
+  color: var(--ink-2);
+}
+.nb-col ul {
+  display: grid;
+  gap: 0.35rem;
+}
+.nb-in .nb-item {
+  text-align: right;
+}
+.nb-item {
+  display: grid;
+  gap: 0.1rem;
+  width: 100%;
+  min-height: 0;
+  padding: 0.35rem 0.55rem;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  text-align: left;
+  position: relative;
+  z-index: 1;
+}
+.nb-item:hover {
+  border-color: var(--ink);
+}
+.nb-item.is-missing {
+  border-style: dashed;
+  color: var(--muted);
+}
+.nb-title {
+  font-size: 0.9rem;
+  line-height: 1.25;
+}
+.nb-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 0.6rem;
+}
+.nb-in .nb-meta {
+  justify-content: flex-end;
+}
+.nb-centre {
+  display: grid;
+  gap: 0.6rem;
+  padding-top: 1.6rem;
+}
+.nb-focus {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.7rem 0.8rem;
+  background: var(--sel);
+  border: 1px solid var(--ink);
+  box-shadow: inset 3px 0 0 var(--accent);
+  position: relative;
+  z-index: 1;
+}
+.nb-focus-title {
+  font-size: 1.05rem;
+  font-weight: 560;
+  line-height: 1.25;
+}
+.nb-both {
+  padding-left: 1.25rem;
+}
+.nb-centre h3 {
+  margin: 0.6rem 0 0 1.25rem;
+  background: var(--paper);
+  position: relative;
+  z-index: 1;
+  justify-self: start;
+  padding-right: 0.4rem;
+}
+
+/* collection map */
+.collection-map {
+  margin: 1.5rem 0 1rem;
+}
+.collection-map svg {
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  overflow: visible;
+}
+.cm-link {
+  fill: none;
+  stroke: var(--ink-2);
+  opacity: 0.32;
+}
+.cm-link.is-on {
+  stroke: var(--accent);
+  opacity: 0.95;
+}
+.cm-link.is-off {
+  opacity: 0.08;
+}
+.cm-node {
+  cursor: pointer;
+}
+.cm-node circle {
+  fill: var(--paper);
+  stroke: var(--ink);
+  stroke-width: 1.2;
+}
+.cm-node.is-on circle {
+  fill: var(--accent);
+  stroke: var(--accent);
+}
+.cm-node text {
+  font: 12.5px var(--serif);
+  fill: var(--ink);
+}
+.cm-count {
+  font: 10px var(--mono);
+  fill: var(--muted);
+}
+.collection-map figcaption {
+  font-size: 0.9rem;
+  color: var(--muted);
+  max-width: 64ch;
+}
+.ws-table summary {
+  font: 0.72rem var(--mono);
+  color: var(--muted);
+  cursor: pointer;
+  padding: 0.5rem 0;
+}
+.ws-table table {
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+.ws-table th,
+.ws-table td {
+  text-align: left;
+  padding: 0.2rem 1.25rem 0.2rem 0;
+  border-bottom: 1px solid var(--rule);
+  font-weight: 400;
+}
+.ws-conn-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1.5rem var(--gutter);
+}
+.ws-conn-grid h3 {
+  font: 0.68rem var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+.ws-conn-grid li {
+  padding: 0.25rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.unresolved {
+  color: var(--muted);
+  font-style: italic;
+}
+
+@media (max-width: 980px) {
+  .ws-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ws-side {
+    position: static;
+    max-height: none;
+  }
+  .ws-results {
+    max-height: 22rem;
+    overflow: auto;
+  }
+  .nb-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+  .nb-lines {
+    display: none;
+  }
+  .nb-in .nb-item,
+  .nb-in .nb-meta {
+    text-align: left;
+    justify-content: flex-start;
+  }
+  .nb-centre {
+    order: -1;
+    padding-top: 0;
+  }
+}
+
+/* Changing the result list must not re-lay-out a long note beside it. */
+.ws-side,
+.ws-note {
+  contain: layout style;
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Optimization &amp; Generalization — an independent research notebook. Notes on mathematics, learning, and computation." />
+    <meta property="og:title" content="Optimization &amp; Generalization" />
+    <meta property="og:description" content="Optimization &amp; Generalization — an independent research notebook. Notes on mathematics, learning, and computation." />
+    <meta property="og:type" content="website" />
+    <title>Home · Optimization &amp; Generalization</title>
+    <script>
+      // Apply the saved or system theme before first paint.
+      try {
+        var t = localStorage.getItem("atlas-theme");
+        document.documentElement.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      } catch (e) {
+        document.documentElement.dataset.theme = "light";
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

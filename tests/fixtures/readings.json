@@ -1,0 +1,256 @@
+{
+  "readings": [
+    {
+      "id": "capacity-notes",
+      "concept": "capacity",
+      "kind": "author",
+      "title": "Synthetic capacity note",
+      "file": "tests/fixtures/readings/capacity-notes.md",
+      "digest": "fea0f6086414e902a9aafcf076be3441aed5b29965b6571d768c8fff6b3b4315",
+      "words": 28,
+      "authorship": {
+        "author": "Fixture Author"
+      },
+      "source": {
+        "inspection": "not-stated",
+        "consulted": []
+      },
+      "review": {
+        "scientific": "not-reviewed"
+      },
+      "publication": {
+        "status": "approved",
+        "approved": "2026-11-28",
+        "by": "Fixture"
+      }
+    },
+    {
+      "id": "capacity-overview",
+      "concept": "capacity",
+      "kind": "overview",
+      "title": "AI overview",
+      "file": "tests/fixtures/readings/capacity-overview.md",
+      "digest": "6a41ee2a306e43e3c3ed6b20b49b380eb52aca726753152b882f5781a80a0871",
+      "words": 11,
+      "authorship": {},
+      "source": {
+        "inspection": "abstract",
+        "consulted": [
+          {
+            "label": "arXiv abstract 1611.03530",
+            "url": "https://arxiv.org/abs/1611.03530"
+          }
+        ]
+      },
+      "review": {
+        "scientific": "not-reviewed"
+      },
+      "publication": {
+        "status": "approved",
+        "approved": "2026-11-28",
+        "by": "Fixture"
+      },
+      "generated": {
+        "tool": "Fixture generator",
+        "model": "none (synthetic text)",
+        "date": "2026-11-28",
+        "method": "Written by hand for automated tests."
+      }
+    },
+    {
+      "id": "lth-notes",
+      "paper": "lth",
+      "kind": "author",
+      "title": "Synthetic long reading",
+      "file": "tests/fixtures/readings/lth-notes.md",
+      "digest": "f1810b411716f3865c9c83671e13bde5ac3ab34474b8c8355cf6410b86c62f5a",
+      "words": 4043,
+      "authorship": {
+        "author": "Fixture Author"
+      },
+      "source": {
+        "inspection": "not-stated",
+        "consulted": []
+      },
+      "review": {
+        "scientific": "not-reviewed"
+      },
+      "publication": {
+        "status": "approved",
+        "approved": "2026-11-28",
+        "by": "Fixture"
+      },
+      "updated": "2026-11-28",
+      "aliases": [
+        "Synthetic long reading"
+      ]
+    },
+    {
+      "id": "lth-overview",
+      "paper": "lth",
+      "kind": "overview",
+      "title": "AI overview",
+      "file": "tests/fixtures/readings/lth-overview.md",
+      "digest": "0e101dbd7a815592b2dc8d77c0344a0d8296507c0eb1e2a0654cc8e495dd93cc",
+      "words": 112,
+      "authorship": {
+        "assistance": "Synthetic placeholder for an AI overview"
+      },
+      "source": {
+        "inspection": "abstract",
+        "consulted": [
+          {
+            "label": "arXiv abstract 1803.03635",
+            "url": "https://arxiv.org/abs/1803.03635"
+          }
+        ]
+      },
+      "review": {
+        "scientific": "not-reviewed"
+      },
+      "publication": {
+        "status": "approved",
+        "approved": "2026-11-28",
+        "by": "Fixture"
+      },
+      "generated": {
+        "tool": "Fixture generator",
+        "model": "none (synthetic text)",
+        "date": "2026-11-28",
+        "method": "Written by hand for automated tests."
+      }
+    },
+    {
+      "id": "lmc-notes",
+      "paper": "lmc",
+      "kind": "author",
+      "title": "Synthetic companion",
+      "file": "tests/fixtures/readings/lmc-notes.md",
+      "digest": "f93d052f7a079ed3b4896aab397d9996336150ac5686ce5fa01a5704f433faf9",
+      "words": 419,
+      "authorship": {
+        "author": "Fixture Author"
+      },
+      "source": {
+        "inspection": "full-text",
+        "consulted": []
+      },
+      "review": {
+        "scientific": "author-reviewed",
+        "date": "2026-11-28"
+      },
+      "publication": {
+        "status": "approved",
+        "approved": "2026-11-28",
+        "by": "Fixture"
+      },
+      "aliases": [
+        "Synthetic companion"
+      ]
+    },
+    {
+      "id": "lmc-notes-2",
+      "paper": "lmc",
+      "kind": "author",
+      "title": "Synthetic second note",
+      "file": "tests/fixtures/readings/lmc-notes-2.md",
+      "digest": "70d96a688487e7c4f39267d4c3c837e817dafc9e11e87ea6616294187ca93832",
+      "words": 152,
+      "authorship": {
+        "author": "Fixture Author"
+      },
+      "source": {
+        "inspection": "not-stated",
+        "consulted": []
+      },
+      "review": {
+        "scientific": "not-reviewed"
+      },
+      "publication": {
+        "status": "approved",
+        "approved": "2026-11-28",
+        "by": "Fixture"
+      },
+      "aliases": [
+        "Synthetic second note"
+      ]
+    },
+    {
+      "id": "ntk-curated",
+      "paper": "ntk",
+      "kind": "curated",
+      "title": "Synthetic curated reading",
+      "file": "tests/fixtures/readings/ntk-curated.md",
+      "digest": "8bb3a2aa2ba4ac9641c616f4df0847a4cb3ea062670a829ad0e4ede1fc0595c4",
+      "words": 353,
+      "authorship": {
+        "author": "Fixture Author",
+        "assistance": "First draft generated by a fixture generator, then revised"
+      },
+      "source": {
+        "inspection": "full-text",
+        "consulted": [
+          {
+            "label": "arXiv 1806.07572",
+            "url": "https://arxiv.org/abs/1806.07572"
+          }
+        ]
+      },
+      "review": {
+        "scientific": "author-reviewed",
+        "date": "2026-11-28"
+      },
+      "publication": {
+        "status": "approved",
+        "approved": "2026-11-28",
+        "by": "Fixture"
+      },
+      "generated": {
+        "tool": "Fixture generator",
+        "model": "none (synthetic text)",
+        "date": "2026-11-28",
+        "method": "Written by hand for automated tests."
+      },
+      "curation": {
+        "draftDigest": "6ac873b50f8343ce8b194c51ca96e59b25ec6b9bbf905517baf78dffce28be02",
+        "revised": "2026-11-28",
+        "statement": "Synthetic statement: the fixture author rewrote every section of the generated draft."
+      }
+    },
+    {
+      "id": "rethinking-generalization-overview",
+      "paper": "rethinking-generalization",
+      "kind": "overview",
+      "title": "AI overview",
+      "file": "tests/fixtures/readings/rethinking-generalization-overview.md",
+      "digest": "99457a69c255e701648fc788d4900bee28a29e0cbe8cfdf0d8e87d0df1ec6abe",
+      "words": 111,
+      "authorship": {
+        "assistance": "Synthetic placeholder for an AI overview"
+      },
+      "source": {
+        "inspection": "abstract",
+        "consulted": [
+          {
+            "label": "arXiv abstract 1611.03530",
+            "url": "https://arxiv.org/abs/1611.03530"
+          }
+        ]
+      },
+      "review": {
+        "scientific": "not-reviewed"
+      },
+      "publication": {
+        "status": "approved",
+        "approved": "2026-11-28",
+        "by": "Fixture"
+      },
+      "generated": {
+        "tool": "Fixture generator",
+        "model": "none (synthetic text)",
+        "date": "2026-11-28",
+        "method": "Written by hand for automated tests."
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+name: Pages
+# Deploys main to GitHub Pages. Requires Settings → Pages → Source: GitHub Actions.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      # A project site is served at /<repository>/ with the repository's exact
+      # case. For a user site or a custom domain, set this to "/".
+      SITE_BASE: /${{ github.event.repository.name }}/
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run content:check -- --public-only
+      - run: node scripts/media-allowlist.mjs --check
+      - run: node scripts/check-tree.mjs --worktree --index --commit HEAD
+      - run: npm test
+      - run: npx tsc -b && node scripts/site.mjs
+      - run: node scripts/check-tree.mjs --artifact dist
+      - run: node scripts/reproduce.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    # The only job that may write to Pages or request an OIDC token.
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

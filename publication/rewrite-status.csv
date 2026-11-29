@@ -1,0 +1,93 @@
+order,note_title,rewrite_status,ledger_raw_status
+U1,Implicit acceleration by overparameterization,completed,✅ done
+U2,Gram matrix,completed,✅ done
+1,Subgroups cyclic groups and orders,completed,✅ done
+2,Permutations and dihedral symmetry,completed,✅ done
+3,Gradient flow and spectral learning,completed,✅ done
+4,Conditioning and preconditioning,completed,✅ done
+5,SGD momentum and Adam,completed,✅ done
+6,Empirical risk and generalization,completed,✅ done
+7,Initialization residual paths and normalization,completed,✅ done
+8,Backpropagation and reverse mode,completed,✅ done
+9,QR SVD and numerical least squares,completed,✅ done
+10,Linear systems and Euler stability,completed,✅ done
+11,Convexity and constrained optimization,completed,✅ done (codex)
+12,Taylor expansion and error,completed,✅ done (codex)
+13,Entropy cross-entropy and KL,completed,✅ done (codex)
+14,Rate distortion and lossy coding,interrupted,interrupted (codex)
+15,Mutual information and channels,queued,queued
+16,Source coding and Huffman trees,queued,queued
+17,Maximum margins and kernels,queued,queued
+18,Concentration and tail bounds,queued,queued
+19,Covariance and Gaussian geometry,queued,queued
+20,Linear regression inference,queued,queued
+21,Autoregressive transformers and masking,queued,queued
+22,Representations and equivariance,queued,queued
+23,Graph message passing and oversmoothing,queued,queued
+24,Contrastive learning and retrieval,queued,queued
+25,Score functions and Langevin dynamics,queued,queued
+26,Diffusion models and noise prediction,queued,queued
+27,Diffusion and stochastic dynamics,queued,queued
+28,Ito formula and multiplicative noise,queued,queued
+29,Nonlinear stability and bifurcations,queued,queued
+30,Gaussian processes and uncertainty,queued,queued
+31,Variational autoencoders and ELBO,queued,queued
+32,Likelihood and Bayesian updating,queued,queued
+33,Scores Fisher information and the delta method,queued,queued
+34,Estimators bias and risk,queued,queued
+35,Regression losses and calibration,queued,queued
+36,Metrics thresholds and calibration,queued,queued
+37,Validation and data leakage,queued,queued
+38,Training loops and numerical debugging,queued,queued
+39,Ablations seeds and reproducibility,queued,queued
+40,Distribution shift and error slicing,queued,queued
+41,Jacobians and change of variables,queued,queued
+42,Normalizing flows and exact likelihood,queued,queued
+43,Hamiltonian systems and symplectic Euler,queued,queued
+44,Runge Kutta and error control,queued,queued
+45,Homomorphisms and quotient groups,queued,queued
+46,Group actions and Burnside counting,queued,queued
+47,Characters of finite representations,queued,queued
+48,Sylow counts and group structure,queued,queued
+49,Causal graphs and adjustment,queued,queued
+50,Distribution toolkit,queued,queued
+51,Experimental design and multiple testing,queued,queued
+52,Hierarchical models and partial pooling,queued,queued
+53,Joint laws and transformations,queued,queued
+54,Markov chains and Poisson processes,queued,queued
+55,Metropolis Hastings and Monte Carlo error,queued,queued
+56,Missing data and weighting,queued,queued
+57,Probability and conditioning,queued,queued
+58,Sampling and uncertainty,queued,queued
+59,Boundary-value problems and Fourier modes,queued,queued
+60,First-order ODEs and phase lines,queued,queued
+61,Laplace transform and impulse response,queued,queued
+62,Picard iteration and existence,queued,queued
+63,Second-order oscillators and resonance,queued,queued
+64,Variation of constants and Green functions,queued,queued
+65,Weak solutions and Galerkin projection,queued,queued
+66,Differentiating under the integral,queued,queued
+67,Best responses and Nash equilibria,queued,queued
+68,Extensive games and backward induction,queued,queued
+69,Potential games and replicator dynamics,queued,queued
+70,Repeated games and credible cooperation,queued,queued
+71,Zero-sum games and minimax,queued,queued
+72,Counting and inclusion exclusion,queued,queued
+73,Generating functions and recurrences,queued,queued
+74,Church numerals and booleans,queued,queued
+75,Lambda calculus evaluation and fixed points,queued,queued
+76,SKI combinators and reduction,queued,queued
+77,Complex differentiability and contour integrals,queued,queued
+78,Gradient boosting as functional descent,queued,queued
+79,Trees bagging and random forests,queued,queued
+80,Convolutions and receptive fields,queued,queued
+81,Clustering mixtures and EM,queued,queued
+82,Split conformal prediction,queued,queued
+83,Hidden Markov models and filtering,queued,queued
+84,Kalman filters and innovations,queued,queued
+85,Adversarial objectives and alternating updates,queued,queued
+86,Bellman equations and value iteration,queued,queued
+87,Temporal difference and policy gradients,queued,queued
+88,Estimator risk and shift lab,queued,queued
+89,Masked attention hand calculation lab,queued,queued
+90,Optimizer spectrum lab,queued,queued

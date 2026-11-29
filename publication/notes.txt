@@ -1,0 +1,65 @@
+# Publication allowlist: one exact vault-relative .md path per line (see docs/content.md).
+# Seeded 2026-11-29 from the owner batch authorization: completed or unlisted in publication/rewrite-status.csv, nonempty, passing the safety check.
+ML/Datasets, Models and Phenomena.md
+ML/Double Descent.md
+ML/Input encoding via random compression.md
+ML/Manifold Capacity.md
+ML/Random Features.md
+ML/Regularization.md
+ML/TERMINOLOGY.md
+ML/Weight Decay.md
+ML/computing/Asymptotic Complexity.md
+ML/computing/NumPy broadcasting.md
+ML/computing/Tensors.md
+ML/deep learning/Initialization residual paths and normalization.md
+ML/foundations/Empirical risk and generalization.md
+ML/foundations/Gradient flow and spectral learning.md
+ML/learning theory/Model Complexity Measures.md
+ML/learning theory/NTK - example.md
+ML/learning theory/NTK - tangent features.md
+ML/learning theory/VC dimension.md
+ML/optimization/Backpropagation and reverse mode.md
+ML/optimization/Conditioning and preconditioning.md
+ML/optimization/Implicit acceleration by overparameterization.md
+ML/optimization/SGD momentum and Adam.md
+ML/transformers/Attention.md
+ML/transformers/Multi-head attention.md
+ML/transformers/RoPE.md
+Math/Notation and conventions.md
+Math/Riemann hypothesis.md
+Math/calculus/Convexity and constrained optimization.md
+Math/calculus/Gaussian integral.md
+Math/calculus/Integrals.md
+Math/calculus/Integration by parts.md
+Math/calculus/Logarithm.md
+Math/calculus/Taylor expansion and error.md
+Math/calculus/u-substitution.md
+Math/complex analysis/Euler's formula.md
+Math/differential equations/Graph heat flow.md
+Math/differential equations/Linear systems and Euler stability.md
+Math/group theory/Group theory - numbers as actions.md
+Math/group theory/Permutations and dihedral symmetry.md
+Math/group theory/Subgroups cyclic groups and orders.md
+Math/information theory/Entropy cross-entropy and KL.md
+Math/linear algebra/Discrete Fourier Transform.md
+Math/linear algebra/Gram matrix.md
+Math/linear algebra/Graph Laplacian.md
+Math/linear algebra/P-norms (Lebesgue norms).md
+Math/linear algebra/PCA - widest shadow.md
+Math/linear algebra/PCA.md
+Math/linear algebra/Positive Definite.md
+Math/linear algebra/QR SVD and numerical least squares.md
+Opt-research/notes/COMBINATORIAL INTERPRETABILITY.md
+Opt-research/notes/COMPLEXITY OF NEURAL COMPUTATION IN SUPERPOSITION.md
+Opt-research/notes/EXPLAIN GROKKING CIRCUIT EFFICIENCY.md
+Opt-research/notes/FEATURE LEARNING BEYOND LAZY-RICH.md
+Opt-research/notes/GEOMETRY OF GENERALIZATION.md
+Opt-research/notes/LMC.md
+Opt-research/notes/LTH.md
+Opt-research/notes/MEASURING INTRINSIC DIMENSION.md
+Opt-research/notes/NTK.md
+Opt-research/notes/ON THE MECHANISM AND DYNAMICS OF MODULAR ADDITION.md
+Opt-research/notes/PERMUTATION INVARIANCE IN LMC.md
+Opt-research/notes/SUPERPOSITION, MEMORIZATION, AND DOUBLE DESCENT.md
+Opt-research/notes/TMS.md
+Opt-research/notes/UNDERSTANDING DL REQUIRES RETHINKING GENERALIZATION.md

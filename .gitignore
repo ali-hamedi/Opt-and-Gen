@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+*.tsbuildinfo
+*.log
+.DS_Store
+.atlas-stage/
+review/
+
+# Unapproved reading material (vault matches, AI drafts, owner decisions). Never committed.
+private/
+dist-fixtures/
+.atlas-stage-dev/
+.atlas-stage-fixtures/
+.content-stage-*/
+.content-lock/
