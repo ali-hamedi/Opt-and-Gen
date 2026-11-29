@@ -214,7 +214,7 @@
     "tests/markdown.test.mjs": "74789e32d94ebb611bf0abca78a3d587c6d12559f145b6a1c001c828e04bf41a",
     "tests/media-worker.test.mjs": "b4636aa5cae76c90bd7a607367e30b6e26a270e176a83edda3a110c3dc49633a",
     "tests/publication.test.mjs": "b97fe9b6cbfe03d1b246767b806e48849617a6ec0eddf272d956d789f376697d",
-    "tests/reader.visual.mjs": "ef45b57c5635995de31ee3f690ade825492ead2c7f5690312f613ad1770b305a",
+    "tests/reader.visual.mjs": "2965703144e940654d2e020f9c1b2a92c13cbed9c3e6d9a7ba1661a0b5c6c306",
     "tests/readings.test.mjs": "c8394bf8b0ca9fcdb5000146311f02a5092a1b1c5ec6cbae0036df43bf840b45",
     "tests/snapshot.test.mjs": "b0a8f777db56be3b526c2aea07b2f48fac6c7f8d9a60b1f31f34b803143ba374",
     "tests/vault-scope.test.mjs": "50e11ee45dc65ba8bbc2a0f24cca0820dcae38c83c5dd1829ccfe82493e0d0a0",

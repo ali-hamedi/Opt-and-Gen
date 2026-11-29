@@ -187,6 +187,7 @@ await check("Notes collections use approved targets and recover from zero matche
     assert.deepEqual(await ids(), expected);
   }
   await page.getByRole("button", { name: "Compact", exact: true }).click();
+  await page.locator(".note-list.is-compact").waitFor({ timeout: 10000 }).catch(() => {});
   assert(await page.locator(".note-list.is-compact").isVisible());
   await page.getByRole("searchbox").fill("zzzz-no-reading");
   await page.getByRole("heading", { name: "No readings match these filters" }).waitFor();
@@ -194,8 +195,10 @@ await check("Notes collections use approved targets and recover from zero matche
   await page.getByRole("button", { name: "Clear search and filters" }).click();
   await settle(ids, [...conceptIds, ...paperIds].sort());
   assert.deepEqual(await ids(), [...conceptIds, ...paperIds].sort());
+  await page.locator(".note-list.is-compact").waitFor({ timeout: 10000 }).catch(() => {});
   assert(await page.locator(".note-list.is-compact").isVisible());
   await page.getByRole("button", { name: "Comfortable", exact: true }).click();
+  await page.locator(".note-list.is-compact").waitFor({ state: "detached", timeout: 10000 }).catch(() => {});
   assert.equal(await page.locator(".note-list.is-compact").count(), 0);
   await page.context().close();
 });
