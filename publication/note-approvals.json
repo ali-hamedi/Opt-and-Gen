@@ -104,6 +104,11 @@
     "basis": "batch-2026-11-29",
     "date": "2026-11-29"
   },
+  "ML/optimization/Implicit bias of SGD.md": {
+    "digest": "c72d04332075c9de8f1ba184928c2c0bfb0464dec7ed1e18ec6d646e5061f30b",
+    "basis": "owner",
+    "date": "2026-12-22"
+  },
   "ML/optimization/SGD momentum and Adam.md": {
     "digest": "e99b71666a50b992765136678563a3e3857f30fe61d3b87f7acb229ef63db6de",
     "basis": "batch-2026-11-29",

@@ -61,6 +61,12 @@
         "digest": "c205c14ab96b47a36a3cab871663b80f588408038c35403e2f876a331e83b5e0"
       }
     ],
+    "ML/optimization/Implicit bias of SGD.md": [
+      {
+        "source": "51aaeb04054f2b97d7a62ac172c33be368830aca24e694567f0a8273916a1f46",
+        "digest": "7e0b5cf1741ca7ec424860d0a678876627e8f8f7958caee9d1078c8527d17ba1"
+      }
+    ],
     "ML/optimization/SGD momentum and Adam.md": [
       {
         "source": "57870419772689df71bee96c077bed47b61e14c82a90810d3d6bafbfccd31524",

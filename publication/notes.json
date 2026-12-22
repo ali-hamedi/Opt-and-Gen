@@ -484,6 +484,31 @@
       }
     },
     {
+      "id": "ml-optimization-implicit-bias-of-sgd-ddbd743b87f45f42",
+      "slug": "ml-optimization-implicit-bias-of-sgd-ddbd743b87f45f42",
+      "path": "ML/optimization/Implicit bias of SGD.md",
+      "title": "Implicit bias of SGD: the loss doesn't pick the solution, the optimizer does",
+      "collection": "ML",
+      "digest": "c72d04332075c9de8f1ba184928c2c0bfb0464dec7ed1e18ec6d646e5061f30b",
+      "snapshot": "c72d04332075c9de8f1ba184928c2c0bfb0464dec7ed1e18ec6d646e5061f30b",
+      "words": 1081,
+      "approval": {
+        "basis": "owner",
+        "date": "2026-12-22"
+      },
+      "videos": [],
+      "drawings": [
+        {
+          "file": "notes/drawings/ml-optimization-implicit-bias-of-sgd-ddbd743b87f45f42-1.svg",
+          "digest": "7e0b5cf1741ca7ec424860d0a678876627e8f8f7958caee9d1078c8527d17ba1",
+          "alt": "Illustration 1 for Implicit bias of SGD: the loss doesn't pick the solution, the optimizer does"
+        }
+      ],
+      "provenance": {
+        "preparation": "not established"
+      }
+    },
+    {
       "id": "ml-optimization-sgd-momentum-and-adam-591c8aba27e123b8",
       "slug": "ml-optimization-sgd-momentum-and-adam-591c8aba27e123b8",
       "path": "ML/optimization/SGD momentum and Adam.md",
@@ -1497,9 +1522,9 @@
     }
   ],
   "counts": {
-    "total": 63,
+    "total": 64,
     "Math": 24,
-    "ML": 25,
+    "ML": 26,
     "Opt-research": 14
   }
 }

@@ -21,6 +21,7 @@ ML/learning theory/VC dimension.md
 ML/optimization/Backpropagation and reverse mode.md
 ML/optimization/Conditioning and preconditioning.md
 ML/optimization/Implicit acceleration by overparameterization.md
+ML/optimization/Implicit bias of SGD.md
 ML/optimization/SGD momentum and Adam.md
 ML/transformers/Attention.md
 ML/transformers/Multi-head attention.md
